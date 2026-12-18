@@ -1,18 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <author>
-    <name>John Doe</name>
+    <name>yujianming</name>
   </author>
   <generator uri="https://hexo.io/">Hexo</generator>
   <id>https://hetinto.github.io/</id>
   <link href="https://hetinto.github.io/" rel="alternate"/>
   <link href="https://hetinto.github.io/atom.xml" rel="self"/>
-  <rights>All rights reserved 2026, John Doe</rights>
-  <title>Hexo</title>
+  <rights>All rights reserved 2026, yujianming</rights>
+  <subtitle>时间线变动记录</subtitle>
+  <title>喻建明的个人博客</title>
   <updated>2026-12-18T15:32:07.146Z</updated>
   <entry>
     <author>
-      <name>John Doe</name>
+      <name>yujianming</name>
     </author>
     <id>https://hetinto.github.io/2024/06/06/attribute-aligned-segv/</id>
     <link href="https://hetinto.github.io/2024/06/06/attribute-aligned-segv/"/>
@@ -26,7 +27,7 @@
   </entry>
   <entry>
     <author>
-      <name>John Doe</name>
+      <name>yujianming</name>
     </author>
     <id>https://hetinto.github.io/2024/05/29/vscode-pei-zhi-c-c-huan-jing/</id>
     <link href="https://hetinto.github.io/2024/05/29/vscode-pei-zhi-c-c-huan-jing/"/>
@@ -39,7 +40,7 @@
   </entry>
   <entry>
     <author>
-      <name>John Doe</name>
+      <name>yujianming</name>
     </author>
     <id>https://hetinto.github.io/2024/05/24/jia-gou-zhi-dao/</id>
     <link href="https://hetinto.github.io/2024/05/24/jia-gou-zhi-dao/"/>
@@ -52,7 +53,7 @@
   </entry>
   <entry>
     <author>
-      <name>John Doe</name>
+      <name>yujianming</name>
     </author>
     <id>https://hetinto.github.io/2024/05/23/wang-zhan-tui-jian/</id>
     <link href="https://hetinto.github.io/2024/05/23/wang-zhan-tui-jian/"/>
@@ -65,7 +66,7 @@
   </entry>
   <entry>
     <author>
-      <name>John Doe</name>
+      <name>yujianming</name>
     </author>
     <id>https://hetinto.github.io/2024/05/23/linux-note/</id>
     <link href="https://hetinto.github.io/2024/05/23/linux-note/"/>
@@ -78,7 +79,7 @@
   </entry>
   <entry>
     <author>
-      <name>John Doe</name>
+      <name>yujianming</name>
     </author>
     <category term="Git" scheme="https://hetinto.github.io/tags/Git/"/>
     <id>https://hetinto.github.io/2024/05/23/git-use-tips/</id>
@@ -92,7 +93,7 @@
   </entry>
   <entry>
     <author>
-      <name>John Doe</name>
+      <name>yujianming</name>
     </author>
     <category term="Python" scheme="https://hetinto.github.io/tags/Python/"/>
     <id>https://hetinto.github.io/2024/05/23/python-use-tips/</id>
@@ -106,7 +107,7 @@
   </entry>
   <entry>
     <author>
-      <name>John Doe</name>
+      <name>yujianming</name>
     </author>
     <category term="Linux Software" scheme="https://hetinto.github.io/tags/Linux-Software/"/>
     <id>https://hetinto.github.io/2024/05/23/vim-use-tips/</id>
@@ -121,7 +122,7 @@
   </entry>
   <entry>
     <author>
-      <name>John Doe</name>
+      <name>yujianming</name>
     </author>
     <category term="Debug" scheme="https://hetinto.github.io/tags/Debug/"/>
     <id>https://hetinto.github.io/2024/05/23/gdb-use-tips/</id>
@@ -135,7 +136,7 @@
   </entry>
   <entry>
     <author>
-      <name>John Doe</name>
+      <name>yujianming</name>
     </author>
     <category term="Performance" scheme="https://hetinto.github.io/tags/Performance/"/>
     <id>https://hetinto.github.io/2024/05/23/perf-performance/</id>
