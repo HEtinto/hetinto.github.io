@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>John Doe</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://hetinto.github.io/</id>
+  <link href="https://hetinto.github.io/" rel="alternate"/>
+  <link href="https://hetinto.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, John Doe</rights>
+  <title>Hexo</title>
+  <updated>2026-12-18T15:32:07.146Z</updated>
+  <entry>
+    <author>
+      <name>John Doe</name>
+    </author>
+    <id>https://hetinto.github.io/2024/06/06/attribute-aligned-segv/</id>
+    <link href="https://hetinto.github.io/2024/06/06/attribute-aligned-segv/"/>
+    <published>2024-06-06T02:43:26.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="问题简介"><a href="#问题简介" class="headerlink" title="问题简介"></a>问题简介</h2><p>使用calloc申请一片内存,取其中一部分出来给使用了对齐属性的结构体,导致在访问时出现SEGV错误.</p>
+<h2]]>
+    </summary>
+    <title>__attribute__((aligned())) SEGV</title>
+    <updated>2026-12-18T15:32:07.146Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>John Doe</name>
+    </author>
+    <id>https://hetinto.github.io/2024/05/29/vscode-pei-zhi-c-c-huan-jing/</id>
+    <link href="https://hetinto.github.io/2024/05/29/vscode-pei-zhi-c-c-huan-jing/"/>
+    <published>2024-05-29T06:07:40.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="安装VSCode"><a href="#安装VSCode" class="headerlink" title="安装VSCode"></a>安装VSCode</h2><p>进入网站:<a]]>
+    </summary>
+    <title>VSCode配置C/C++环境</title>
+    <updated>2026-12-18T15:32:07.690Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>John Doe</name>
+    </author>
+    <id>https://hetinto.github.io/2024/05/24/jia-gou-zhi-dao/</id>
+    <link href="https://hetinto.github.io/2024/05/24/jia-gou-zhi-dao/"/>
+    <published>2024-05-24T01:13:09.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="接口设计原则"><a href="#接口设计原则" class="headerlink"]]>
+    </summary>
+    <title>架构之道</title>
+    <updated>2026-12-18T15:32:07.738Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>John Doe</name>
+    </author>
+    <id>https://hetinto.github.io/2024/05/23/wang-zhan-tui-jian/</id>
+    <link href="https://hetinto.github.io/2024/05/23/wang-zhan-tui-jian/"/>
+    <published>2024-05-23T09:25:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="网站"><a href="#网站" class="headerlink" title="网站"></a>网站</h2><p><strong>lwn</strong><br><a href="https://lwn.net/">Welcome to LWN.net]]>
+    </summary>
+    <title>网站推荐</title>
+    <updated>2026-12-18T15:32:07.790Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>John Doe</name>
+    </author>
+    <id>https://hetinto.github.io/2024/05/23/linux-note/</id>
+    <link href="https://hetinto.github.io/2024/05/23/linux-note/"/>
+    <published>2024-05-23T08:12:20.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="udev"><a href="#udev" class="headerlink"]]>
+    </summary>
+    <title>Linux Note</title>
+    <updated>2026-12-18T15:32:07.494Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>John Doe</name>
+    </author>
+    <category term="Git" scheme="https://hetinto.github.io/tags/Git/"/>
+    <id>https://hetinto.github.io/2024/05/23/git-use-tips/</id>
+    <link href="https://hetinto.github.io/2024/05/23/git-use-tips/"/>
+    <published>2024-05-23T07:18:47.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Git切换分支"><a href="#Git切换分支" class="headerlink"]]>
+    </summary>
+    <title>Git Use Tips</title>
+    <updated>2026-12-18T15:32:07.294Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>John Doe</name>
+    </author>
+    <category term="Python" scheme="https://hetinto.github.io/tags/Python/"/>
+    <id>https://hetinto.github.io/2024/05/23/python-use-tips/</id>
+    <link href="https://hetinto.github.io/2024/05/23/python-use-tips/"/>
+    <published>2024-05-23T06:42:50.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="终端调用"><a href="#终端调用" class="headerlink" title="终端调用"></a>终端调用</h2><h3 id="使用os-system"><a href="#使用os-system" class="headerlink"]]>
+    </summary>
+    <title>Python Use Tips</title>
+    <updated>2026-12-18T15:32:07.594Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>John Doe</name>
+    </author>
+    <category term="Linux Software" scheme="https://hetinto.github.io/tags/Linux-Software/"/>
+    <id>https://hetinto.github.io/2024/05/23/vim-use-tips/</id>
+    <link href="https://hetinto.github.io/2024/05/23/vim-use-tips/"/>
+    <published>2024-05-23T06:14:27.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="vim插件"><a href="#vim插件" class="headerlink" title="vim插件"></a>vim插件</h2><p>ctags，cscope</p>
+<h2 id="递归地修改一个文件夹内的所有文件"><a]]>
+    </summary>
+    <title>Vim Use Tips</title>
+    <updated>2026-12-18T15:32:07.642Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>John Doe</name>
+    </author>
+    <category term="Debug" scheme="https://hetinto.github.io/tags/Debug/"/>
+    <id>https://hetinto.github.io/2024/05/23/gdb-use-tips/</id>
+    <link href="https://hetinto.github.io/2024/05/23/gdb-use-tips/"/>
+    <published>2024-05-23T06:08:20.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="反汇编"><a href="#反汇编" class="headerlink" title="反汇编"></a>反汇编</h2><h3 id="指定函数"><a href="#指定函数" class="headerlink"]]>
+    </summary>
+    <title>GDB Use Tips</title>
+    <updated>2026-12-18T15:32:07.238Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>John Doe</name>
+    </author>
+    <category term="Performance" scheme="https://hetinto.github.io/tags/Performance/"/>
+    <id>https://hetinto.github.io/2024/05/23/perf-performance/</id>
+    <link href="https://hetinto.github.io/2024/05/23/perf-performance/"/>
+    <published>2024-05-23T05:51:31.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="获取指定进程id的运行报告"><a href="#获取指定进程id的运行报告" class="headerlink" title="获取指定进程id的运行报告"></a>获取指定进程id的运行报告</h2><p>捕获：</p>
+<figure]]>
+    </summary>
+    <title>Perf Performance</title>
+    <updated>2026-12-18T15:32:07.542Z</updated>
+  </entry>
+</feed>

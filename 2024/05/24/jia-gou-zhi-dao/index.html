@@ -4,12 +4,9 @@
 
 <head>
     <meta charset="utf-8">
-    <meta name="keywords" content="GDB Use Tips, Hexo">
-    <meta name="description" content="反汇编指定函数1(gdb) disassemble main
-
-指定地址1(gdb) disassemble 0x00000000004008fd
-
-指定地址区间1(gdb) disassemble 0x000000000040068a,0">
+    <meta name="keywords" content="架构之道, Hexo">
+    <meta name="description" content="接口设计原则SRP(单一职责原则)该设计原则是基于康威定律(Conway’s Law)的一个推论——一个软件系统的最佳结构高度依赖于开发这个系统的组织的内部结构。这样，每个软件模块都有且只有一个需要被改变的理由。  
+OCP(开闭原则)该设">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
     <meta name="renderer" content="webkit|ie-stand|ie-comp">
@@ -21,7 +18,7 @@
     <!-- Global site tag (gtag.js) - Google Analytics -->
 
 
-    <title>GDB Use Tips | Hexo</title>
+    <title>架构之道 | Hexo</title>
     <link rel="icon" type="image/png" href="/favicon.png">
     
 
@@ -56,7 +53,8 @@
 
     <script src="/libs/jquery/jquery-3.6.0.min.js"></script>
 
-<meta name="generator" content="Hexo 8.1.2"></head>
+<meta name="generator" content="Hexo 8.1.2"><link rel="alternate" href="/atom.xml" title="Hexo" type="application/atom+xml">
+<link rel="stylesheet" href="/css/prism-tomorrow.css" type="text/css"></head>
 
 
 <body>
@@ -338,12 +336,12 @@
 
 
 
-<div class="bg-cover pd-header post-cover" style="background-image: url('/medias/featureimages/20.jpg')">
+<div class="bg-cover pd-header post-cover" style="background-image: url('/medias/featureimages/6.jpg')">
     <div class="container" style="right: 0px;left: 0px;">
         <div class="row">
             <div class="col s12 m12 l12">
                 <div class="brand">
-                    <h1 class="description center-align post-title">GDB Use Tips</h1>
+                    <h1 class="description center-align post-title">架构之道</h1>
                 </div>
             </div>
         </div>
@@ -365,13 +363,9 @@
             <div class="row tag-cate">
                 <div class="col s7">
                     
-                    <div class="article-tag">
-                        
-                            <a href="/tags/Debug/">
-                                <span class="chip bg-color">Debug</span>
-                            </a>
-                        
-                    </div>
+                          <div class="article-tag">
+                            <span class="chip bg-color">No tag</span>
+                          </div>
                     
                 </div>
                 <div class="col s5 right-align">
@@ -383,7 +377,7 @@
                 
                 <div class="post-date info-break-policy">
                     <i class="far fa-calendar-minus fa-fw"></i>Publish Date:&nbsp;&nbsp;
-                    2024-05-23
+                    2024-05-24
                 </div>
                 
 
@@ -404,75 +398,11 @@
 
         <div class="card-content article-card-content">
             <div id="articleContent">
-                <h2 id="反汇编"><a href="#反汇编" class="headerlink" title="反汇编"></a>反汇编</h2><h3 id="指定函数"><a href="#指定函数" class="headerlink" title="指定函数"></a>指定函数</h3><figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">(gdb) disassemble main</span><br></pre></td></tr></table></figure>
-
-<h3 id="指定地址"><a href="#指定地址" class="headerlink" title="指定地址"></a>指定地址</h3><figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">(gdb) disassemble 0x00000000004008fd</span><br></pre></td></tr></table></figure>
-
-<h3 id="指定地址区间"><a href="#指定地址区间" class="headerlink" title="指定地址区间"></a>指定地址区间</h3><figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">(gdb) disassemble 0x000000000040068a,0x00000000004006ac</span><br></pre></td></tr></table></figure>
-
-<h3 id="指定地址或函数，并指定反汇编的字节数"><a href="#指定地址或函数，并指定反汇编的字节数" class="headerlink" title="指定地址或函数，并指定反汇编的字节数"></a>指定地址或函数，并指定反汇编的字节数</h3><figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">(gdb) disassemble main, +10</span><br></pre></td></tr></table></figure>
-
-<h3 id="显示源代码行"><a href="#显示源代码行" class="headerlink" title="显示源代码行"></a>显示源代码行</h3><figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">(gdb) disassemble /m main</span><br></pre></td></tr></table></figure>
-
-<h3 id="显示汇编指令的原始字节值"><a href="#显示汇编指令的原始字节值" class="headerlink" title="显示汇编指令的原始字节值"></a>显示汇编指令的原始字节值</h3><figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">(gdb) disassemble /r main</span><br></pre></td></tr></table></figure>
-
-<h3 id="打印指定变量的值"><a href="#打印指定变量的值" class="headerlink" title="打印指定变量的值"></a>打印指定变量的值</h3><p>对于变量 value:</p>
-<p>n表示内存的长度，是一个正数字，表示从当前地址向后显示几个地址的内容；<br>x表示以什么格式输出，x为16进制，d（十进制），u（十进制无符号），o（八进制），t（二进制），a（按十六进制格式显示地址，并显示距离前继符号的偏移量(offset)。常用于定位未知地址(变量)），c（按字符格式显示变量），f（按浮点数格式显示）。<br>b表示1个字节，h（两个字节），w（四个字节），g（八个字节）当我们指定了位宽长度后，GDB会从指内存定的内存地址开始，读写指定位宽大小，并把其当作一个值取出来。</p>
-<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">x/nxb &amp;value</span><br></pre></td></tr></table></figure>
-
-<h2 id="layout"><a href="#layout" class="headerlink" title="layout"></a>layout</h2><table>
-<thead>
-<tr>
-<th>命令</th>
-<th>作用</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>layout src</td>
-<td>显示源代码窗口</td>
-</tr>
-<tr>
-<td>layout asm</td>
-<td>显示汇编窗口</td>
-</tr>
-<tr>
-<td>layout regs</td>
-<td>显示源代码&#x2F;汇编和寄存器窗口</td>
-</tr>
-<tr>
-<td>layout split</td>
-<td>显示源代码和汇编窗口</td>
-</tr>
-<tr>
-<td>layout next</td>
-<td>显示下一个layout</td>
-</tr>
-<tr>
-<td>layout prev</td>
-<td>显示上一个layout</td>
-</tr>
-<tr>
-<td>ctrl + l</td>
-<td>刷新窗口</td>
-</tr>
-<tr>
-<td>ctrl + x，再按1</td>
-<td>单窗口模式，显示一个窗口</td>
-</tr>
-<tr>
-<td>ctrl + x， 再按2</td>
-<td>双窗口模式，显示两个窗口</td>
-</tr>
-<tr>
-<td>ctrl + x，再按a</td>
-<td>回到传统模式，即退出layout，回到执行layout之前的调试窗口</td>
-</tr>
-</tbody></table>
-<h2 id="gcc编译优化选项问题"><a href="#gcc编译优化选项问题" class="headerlink" title="gcc编译优化选项问题"></a>gcc编译优化选项问题</h2><p>1.直接降低优化为-O0；<br>2.直接打印需要的变量；<br>3.使用volatile修饰需要查看的变量；<br>4.使用编译指令关闭指定函数的优化(gcc4.4以上):</p>
-<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">void</span> <span class="title function_">func</span><span class="params">()</span> __<span class="title function_">attribute__</span> <span class="params">((optimize(<span class="number">0</span>)))</span>&#123;</span><br><span class="line">...</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-
-<p>5.将某段代码的优化关闭</p>
-<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">pragma</span>  GCC push_options <span class="comment">// 暂存原先的编译选项</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">pragma</span> GCC optomize (0)</span></span><br><span class="line"><span class="comment">//需要设置编译选项的代码</span></span><br><span class="line"><span class="meta">#<span class="keyword">pragma</span> GCC pop_options <span class="comment">// 还原原先的编译选项</span></span></span><br></pre></td></tr></table></figure>
+                <h2 id="接口设计原则"><a href="#接口设计原则" class="headerlink" title="接口设计原则"></a>接口设计原则</h2><p><strong>SRP(单一职责原则)</strong><br>该设计原则是基于康威定律(Conway’s Law)的一个推论——一个软件系统的最佳结构高度依赖于开发这个系统的组织的内部结构。这样，每个软件模块都有且只有一个需要被改变的理由。  </p>
+<p><strong>OCP(开闭原则)</strong><br>该设计原则是由Bertrand Meyer在20世纪80年代大力推广的，其核心要素是：如果软件系统想要更容易被改变，那么其设计就必须允许新增代码来修改系统行为，而非只能靠修改原来的代码。</p>
+<p><strong>LSP(里氏替换原则)</strong><br>该设计原则是Barbara Liskov在1988年提出的一个著名的子类型定义。简单来说，这项原则的意思是如果想用可替换的组件来构建软件系统，那么这些组件就必须遵守同一个约定，以便让这些组件可以相互替换。</p>
+<p><strong>ISP(接口隔离原则)</strong><br>这项设计原则主要告诫软件设计师应该在设计中避免不必要的依赖。</p>
+<p><strong>DIP(依赖反转原则)</strong><br>该设计原则指出高层策略性的代码不应该依赖实现底层细节的代码，恰恰相反，那些实现底层细节的代码应该依赖高层策略性的代码。</p>
 
                 
             </div>
@@ -499,7 +429,7 @@
                     </i>
                 </span>
                 <span class="reprint-info">
-                    <a href="http://example.com/2024/05/23/GDB-Use-Tips/">http://example.com/2024/05/23/GDB-Use-Tips/</a>
+                    <a href="https://hetinto.github.io/2024/05/24/jia-gou-zhi-dao/">https://hetinto.github.io/2024/05/24/jia-gou-zhi-dao/</a>
                 </span>
             </div>
             <div class="reprint__notice">
@@ -536,11 +466,7 @@
                 <div class="post-meta__tag-list" style="display: inline-block;">
                     
                         <div class="article-tag">
-                            
-                                <a href="/tags/Debug/">
-                                    <span class="chip bg-color">Debug</span>
-                                </a>
-                            
+                            <span class="chip bg-color">No tag</span>
                         </div>
                     
                 </div>
@@ -621,13 +547,13 @@
             <div class="article-badge left-badge text-color">
                 <i class="fas fa-chevron-left"></i>&nbsp;Previous</div>
             <div class="card">
-                <a href="/2024/05/23/Vim-Use-Tips/">
+                <a href="/2024/05/29/vscode-pei-zhi-c-c-huan-jing/">
                     <div class="card-image">
                         
                         
-                        <img src="/medias/featureimages/7.jpg" class="responsive-img" alt="Vim Use Tips">
+                        <img src="/medias/featureimages/8.jpg" class="responsive-img" alt="VSCode配置C/C++环境">
                         
-                        <span class="card-title">Vim Use Tips</span>
+                        <span class="card-title">VSCode配置C/C++环境</span>
                     </div>
                 </a>
                 <div class="card-content article-content">
@@ -638,7 +564,7 @@
                     </div>
                     <div class="publish-info">
                         <span class="publish-date">
-                            <i class="far fa-clock fa-fw icon-date"></i>2024-05-23
+                            <i class="far fa-clock fa-fw icon-date"></i>2024-05-29
                         </span>
                         <span class="publish-author">
                             
@@ -647,14 +573,6 @@
                             
                         </span>
                     </div>
-                </div>
-                
-                <div class="card-action article-tags">
-                    
-                    <a href="/tags/Linux-Software/">
-                        <span class="chip bg-color">Linux Software</span>
-                    </a>
-                    
                 </div>
                 
             </div>
@@ -666,13 +584,13 @@
                 Next&nbsp;<i class="fas fa-chevron-right"></i>
             </div>
             <div class="card">
-                <a href="/2024/05/23/Perf-Performance/">
+                <a href="/2024/05/23/wang-zhan-tui-jian/">
                     <div class="card-image">
                         
                         
-                        <img src="/medias/featureimages/15.jpg" class="responsive-img" alt="Perf Performance">
+                        <img src="/medias/featureimages/8.jpg" class="responsive-img" alt="网站推荐">
                         
-                        <span class="card-title">Perf Performance</span>
+                        <span class="card-title">网站推荐</span>
                     </div>
                 </a>
                 <div class="card-content article-content">
@@ -692,14 +610,6 @@
                             
                         </span>
                     </div>
-                </div>
-                
-                <div class="card-action article-tags">
-                    
-                    <a href="/tags/Performance/">
-                        <span class="chip bg-color">Performance</span>
-                    </a>
-                    
                 </div>
                 
             </div>
