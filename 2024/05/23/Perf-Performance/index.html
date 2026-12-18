@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  
+  
+  <title>Perf Performance | Hexo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="获取指定进程id的运行报告捕获： 1perf record -g -p pid  打开捕获生成的报告 1perf report  获取系统实时运行状态1perf top  cache line检查参考：https:&#x2F;&#x2F;www.cnblogs.com&#x2F;diegodu&#x2F;p&#x2F;9340243.html 生成报告 1perf c2c record -p 进程id  读取报告 1perf c2c report">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Perf Performance">
+<meta property="og:url" content="http://example.com/2024/05/23/Perf-Performance/index.html">
+<meta property="og:site_name" content="Hexo">
+<meta property="og:description" content="获取指定进程id的运行报告捕获： 1perf record -g -p pid  打开捕获生成的报告 1perf report  获取系统实时运行状态1perf top  cache line检查参考：https:&#x2F;&#x2F;www.cnblogs.com&#x2F;diegodu&#x2F;p&#x2F;9340243.html 生成报告 1perf c2c record -p 进程id  读取报告 1perf c2c report">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2024-05-23T05:51:31.000Z">
+<meta property="article:modified_time" content="2026-12-18T15:32:07.542Z">
+<meta property="article:author" content="John Doe">
+<meta property="article:tag" content="Performance">
+<meta name="twitter:card" content="summary">
+  
+    <link rel="alternate" href="/atom.xml" title="Hexo" type="application/atom+xml">
+  
+  
+    <link rel="shortcut icon" href="/favicon.png">
+  
+  
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  
+    
+<link rel="stylesheet" href="/fancybox/jquery.fancybox.min.css">
+
+  
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+<body>
+  <div id="container">
+    <div id="wrap">
+      <header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      <h1 id="logo-wrap">
+        <a href="/" id="logo">Hexo</a>
+      </h1>
+      
+    </div>
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
+        
+          <a class="main-nav-link" href="/">Home</a>
+        
+          <a class="main-nav-link" href="/archives">Archives</a>
+        
+      </nav>
+      <nav id="sub-nav">
+        
+        
+          <a class="nav-icon" href="/atom.xml" title="RSS Feed"><span class="fa fa-rss"></span></a>
+        
+        <a class="nav-icon nav-search-btn" title="Search"><span class="fa fa-search"></span></a>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="Search"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="http://example.com"></form>
+      </div>
+    </div>
+  </div>
+</header>
+
+      <div class="outer">
+        <section id="main"><article id="post-Perf-Performance" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/2024/05/23/Perf-Performance/" class="article-date">
+  <time class="dt-published" datetime="2024-05-23T05:51:31.000Z" itemprop="datePublished">2024-05-23</time>
+</a>
+    
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      Perf Performance
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <h2 id="获取指定进程id的运行报告"><a href="#获取指定进程id的运行报告" class="headerlink" title="获取指定进程id的运行报告"></a>获取指定进程id的运行报告</h2><p>捕获：</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">perf record <span class="attr">-g</span> <span class="attr">-p</span> pid</span><br></pre></td></tr></table></figure>
+
+<p>打开捕获生成的报告</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">perf report</span><br></pre></td></tr></table></figure>
+
+<h2 id="获取系统实时运行状态"><a href="#获取系统实时运行状态" class="headerlink" title="获取系统实时运行状态"></a>获取系统实时运行状态</h2><figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">perf top</span><br></pre></td></tr></table></figure>
+
+<h2 id="cache-line检查"><a href="#cache-line检查" class="headerlink" title="cache line检查"></a>cache line检查</h2><p>参考：<a target="_blank" rel="noopener" href="https://www.cnblogs.com/diegodu/p/9340243.html">https://www.cnblogs.com/diegodu/p/9340243.html</a></p>
+<p>生成报告</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">perf c2c record <span class="attr">-p</span> 进程<span class="built_in">id</span></span><br></pre></td></tr></table></figure>
+
+<p>读取报告</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">perf c2c report <span class="attr">-i</span> perf.data</span><br></pre></td></tr></table></figure>
+
+<p>重点关注：</p>
+<p>RmtHitm栏目，它表示命中远程的Modified状态的cache line，当一个Cache line被标记为Modified状态后，在另一个处理器B读同一个变量前，该对B处理器本地Cache line发起Invaidate操作，标记处理器B的cache line为Invaidate状态，若B处理器读写该变量时遇到了Invaidate状态，则引发Caceh Miss，从而处理器B从内存中将最新的数据拷贝到Cache line中，然后处理器B再对变量做读写操作.</p>
+<p>Cache line伪共享</p>
+<p>多个处理器修改本地Cache line上的变量导致的，这些变量实际上存储在同一条cache line中，由于cache一致性协议，两个处理器存储了相同的cache line的拷贝的前提下，本地cache line变量的修改导致本地cache line状态变为Modified，从而引发另一个存储了相同的cache line的的拷贝的处理器的Cache line的Invaidate状态变更，使得cache line被访问时引发cache miss，从而伤害到应用性能。</p>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="http://example.com/2024/05/23/Perf-Performance/" data-id="cuid0HGeoyy7s-M2x7nXL_lIF" data-title="Perf Performance" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Performance/" rel="tag">Performance</a></li></ul>
+
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+    <a href="/2024/05/23/GDB-Use-Tips/" id="article-nav-newer" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">Newer</strong>
+      <div class="article-nav-title">
+        
+          GDB Use Tips
+        
+      </div>
+    </a>
+  
+  
+</nav>
+
+  
+</article>
+
+
+</section>
+        
+          <aside id="sidebar">
+  
+    
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">Tags</h3>
+    <div class="widget">
+      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/tags/Debug/" rel="tag">Debug</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/Git/" rel="tag">Git</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/Linux-Software/" rel="tag">Linux Software</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/Performance/" rel="tag">Performance</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/Python/" rel="tag">Python</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">Tag Cloud</h3>
+    <div class="widget tagcloud">
+      <a href="/tags/Debug/" style="font-size: 10px;">Debug</a> <a href="/tags/Git/" style="font-size: 10px;">Git</a> <a href="/tags/Linux-Software/" style="font-size: 10px;">Linux Software</a> <a href="/tags/Performance/" style="font-size: 10px;">Performance</a> <a href="/tags/Python/" style="font-size: 10px;">Python</a>
+    </div>
+  </div>
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">Archives</h3>
+    <div class="widget">
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2024/06/">June 2024</a></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2024/05/">May 2024</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">Recent Posts</h3>
+    <div class="widget">
+      <ul>
+        
+          <li>
+            <a href="/2024/06/06/attribute-aligned-SEGV/">__attribute__((aligned())) SEGV</a>
+          </li>
+        
+          <li>
+            <a href="/2024/05/29/VSCode%E9%85%8D%E7%BD%AEC-C-%E7%8E%AF%E5%A2%83/">VSCode配置C/C++环境</a>
+          </li>
+        
+          <li>
+            <a href="/2024/05/24/%E6%9E%B6%E6%9E%84%E4%B9%8B%E9%81%93/">架构之道</a>
+          </li>
+        
+          <li>
+            <a href="/2024/05/23/%E7%BD%91%E7%AB%99%E6%8E%A8%E8%8D%90/">网站推荐</a>
+          </li>
+        
+          <li>
+            <a href="/2024/05/23/Linux-Note/">Linux Note</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+
+  
+</aside>
+        
+      </div>
+      <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      
+      &copy; 2026 John Doe<br>
+      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    <nav id="mobile-nav">
+  
+    <a href="/" class="mobile-nav-link">Home</a>
+  
+    <a href="/archives" class="mobile-nav-link">Archives</a>
+  
+</nav>
+    
+
+
+<script src="/js/jquery-3.6.4.min.js"></script>
+
+
+
+  
+<script src="/fancybox/jquery.fancybox.min.js"></script>
+
+
+
+
+<script src="/js/script.js"></script>
+
+
+
+
+
+  </div>
+</body>
+</html>
