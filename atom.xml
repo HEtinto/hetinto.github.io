@@ -10,7 +10,21 @@
   <rights>All rights reserved 2026, yujianming</rights>
   <subtitle>时间线变动记录</subtitle>
   <title>喻建明的个人博客</title>
-  <updated>2026-12-19T16:50:18.095Z</updated>
+  <updated>2026-12-20T07:16:01.636Z</updated>
+  <entry>
+    <author>
+      <name>yujianming</name>
+    </author>
+    <id>https://hetinto.github.io/2026/12/20/fu-wu-qi-de-chu-shi-hua/</id>
+    <link href="https://hetinto.github.io/2026/12/20/fu-wu-qi-de-chu-shi-hua/"/>
+    <published>2026-12-20T01:13:09.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="Linux系统初始设置"><a href="#Linux系统初始设置" class="headerlink" title="Linux系统初始设置"></a>Linux系统初始设置</h1><p>保存个人习惯用的linux系统初始配置.</p>
+<h2]]>
+    </summary>
+    <title>linux系统初始设置</title>
+    <updated>2026-12-20T07:16:01.636Z</updated>
+  </entry>
   <entry>
     <author>
       <name>yujianming</name>
@@ -24,18 +38,6 @@
     </summary>
     <title>分布式架构</title>
     <updated>2026-12-19T16:50:18.095Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>yujianming</name>
-    </author>
-    <id>https://hetinto.github.io/2026/12/18/fu-wu-qi-de-chu-shi-hua/</id>
-    <link href="https://hetinto.github.io/2026/12/18/fu-wu-qi-de-chu-shi-hua/"/>
-    <published>2026-12-18T13:14:55.667Z</published>
-    <summary>
-      <![CDATA[<h1 id="系统初始设置"><a href="#系统初始设置" class="headerlink" title="系统初始设置"></a>系统初始设置</h1><h2 id="安装GCC-G-环境"><a href="#安装GCC-G-环境"]]>
-    </summary>
-    <updated>2026-12-19T16:00:24.093Z</updated>
   </entry>
   <entry>
     <author>

@@ -4,11 +4,11 @@
   
     
     <entry>
-      <title>分布式架构</title>
-      <link href="/2026/12/20/fen-bu-shi-jia-gou/"/>
-      <url>/2026/12/20/fen-bu-shi-jia-gou/</url>
+      <title>linux系统初始设置</title>
+      <link href="/2026/12/20/fu-wu-qi-de-chu-shi-hua/"/>
+      <url>/2026/12/20/fu-wu-qi-de-chu-shi-hua/</url>
       
-        <content type="html"><![CDATA[<h2 id="分布式架构网站资料"><a href="#分布式架构网站资料" class="headerlink" title="分布式架构网站资料"></a>分布式架构网站资料</h2><ol><li><strong>System Design Interview – Step by Step Guide（视频）</strong><a href="https://www.youtube.com/watch?v=bUHFg8CZFws">https://www.youtube.com/watch?v=bUHFg8CZFws</a><br>一步步讲解系统设计面试流程：澄清需求、容量估算、高层架构、深挖关键模块、权衡取舍。</li><li><strong>System Design Primer（经典开源仓库）</strong><a href="https://github.com/donnemartin/system-design-primer">https://github.com/donnemartin/system-design-primer</a><br>超火的系统设计入门 &#x2F; 面试资料，含设计方法论、常见题（短链、推特时间线等）、中英文资料。</li><li><strong>ConsistentHash（一致性哈希实现）</strong><a href="https://github.com/Jaskey/ConsistentHash">https://github.com/Jaskey/ConsistentHash</a><br>一致性哈希算法的代码仓库，解决分布式缓存 &#x2F; 负载均衡节点增减时大量 key 重新映射的问题，常配合虚拟节点降低数据迁移。</li></ol><h2 id="拍拍贷分布式系统分析"><a href="#拍拍贷分布式系统分析" class="headerlink" title="拍拍贷分布式系统分析"></a>拍拍贷分布式系统分析</h2><h3 id="设计目标"><a href="#设计目标" class="headerlink" title="设计目标"></a>设计目标</h3><h4 id="HA保证-高可用"><a href="#HA保证-高可用" class="headerlink" title="HA保证(高可用)"></a>HA保证(高可用)</h4><ul><li>Broker无状态。</li><li>MySQL消息数据库由DBA通过主从保证HA。</li><li>Broker定期同步元数据库中的元数据，源数据库挂，仅影响元数据管理功能，现有生产和消息无影响。</li><li>管理界面挂，仅影响元数据管理功能，现有生产和消费无影响。</li><li>生产者挂，通过Metrics监控告警提醒。</li><li>消费者挂，或者慢消费(lag监控), 通过Metrics监控告警提醒。</li></ul><h3 id="同步和异步Produce"><a href="#同步和异步Produce" class="headerlink" title="同步和异步Produce"></a>同步和异步Produce</h3><p>生产者有两种发送消息给Broker的模式，一种是异步，一种是同步。</p><p>异步发送模式性能吞吐量大于同步发送模式，但异步发送可能会丢消息，可靠性弱于同步发送消息。针对实时性和可靠性有严格要求的业务场景，以及明确要求消息落库的场景，推荐使用同步发送模式。</p><h3 id="Lag堆积监控"><a href="#Lag堆积监控" class="headerlink" title="Lag堆积监控"></a>Lag堆积监控</h3><p>介绍: <a href="https://github.com/linkedin/Burrow">https://github.com/linkedin/Burrow</a> (lag也被称为Burrow)</p>]]></content>
+        <content type="html"><![CDATA[<h1 id="Linux系统初始设置"><a href="#Linux系统初始设置" class="headerlink" title="Linux系统初始设置"></a>Linux系统初始设置</h1><p>保存个人习惯用的linux系统初始配置.</p><h2 id="安装GCC-G-环境"><a href="#安装GCC-G-环境" class="headerlink" title="安装GCC&amp;G++环境"></a>安装GCC&amp;G++环境</h2><p>命令: <code>sudo dnf group install development-tools</code></p><h2 id="安装Cmake"><a href="#安装Cmake" class="headerlink" title="安装Cmake"></a>安装Cmake</h2><p>命令: <code>dnf install cmake</code></p><h2 id="安装字体"><a href="#安装字体" class="headerlink" title="安装字体"></a>安装字体</h2><p>使用 Maple Mono 字体, 网站: <code>https://font.subf.dev/zh-cn/</code></p>]]></content>
       
       
       
@@ -17,11 +17,11 @@
     
     
     <entry>
-      <title></title>
-      <link href="/2026/12/18/fu-wu-qi-de-chu-shi-hua/"/>
-      <url>/2026/12/18/fu-wu-qi-de-chu-shi-hua/</url>
+      <title>分布式架构</title>
+      <link href="/2026/12/20/fen-bu-shi-jia-gou/"/>
+      <url>/2026/12/20/fen-bu-shi-jia-gou/</url>
       
-        <content type="html"><![CDATA[<h1 id="系统初始设置"><a href="#系统初始设置" class="headerlink" title="系统初始设置"></a>系统初始设置</h1><h2 id="安装GCC-G-环境"><a href="#安装GCC-G-环境" class="headerlink" title="安装GCC&amp;G++环境"></a>安装GCC&amp;G++环境</h2><p>命令: <code>sudo dnf group install development-tools</code></p><h2 id="安装Cmake"><a href="#安装Cmake" class="headerlink" title="安装Cmake"></a>安装Cmake</h2><p>命令: <code>dnf install cmake</code></p><h2 id="安装字体"><a href="#安装字体" class="headerlink" title="安装字体"></a>安装字体</h2><p>使用 Maple Mono 字体, 网站: <code>https://font.subf.dev/zh-cn/</code></p>]]></content>
+        <content type="html"><![CDATA[<h2 id="分布式架构网站资料"><a href="#分布式架构网站资料" class="headerlink" title="分布式架构网站资料"></a>分布式架构网站资料</h2><ol><li><strong>System Design Interview – Step by Step Guide（视频）</strong><a href="https://www.youtube.com/watch?v=bUHFg8CZFws">https://www.youtube.com/watch?v=bUHFg8CZFws</a><br>一步步讲解系统设计面试流程：澄清需求、容量估算、高层架构、深挖关键模块、权衡取舍。</li><li><strong>System Design Primer（经典开源仓库）</strong><a href="https://github.com/donnemartin/system-design-primer">https://github.com/donnemartin/system-design-primer</a><br>超火的系统设计入门 &#x2F; 面试资料，含设计方法论、常见题（短链、推特时间线等）、中英文资料。</li><li><strong>ConsistentHash（一致性哈希实现）</strong><a href="https://github.com/Jaskey/ConsistentHash">https://github.com/Jaskey/ConsistentHash</a><br>一致性哈希算法的代码仓库，解决分布式缓存 &#x2F; 负载均衡节点增减时大量 key 重新映射的问题，常配合虚拟节点降低数据迁移。</li></ol><h2 id="拍拍贷分布式系统分析"><a href="#拍拍贷分布式系统分析" class="headerlink" title="拍拍贷分布式系统分析"></a>拍拍贷分布式系统分析</h2><h3 id="设计目标"><a href="#设计目标" class="headerlink" title="设计目标"></a>设计目标</h3><h4 id="HA保证-高可用"><a href="#HA保证-高可用" class="headerlink" title="HA保证(高可用)"></a>HA保证(高可用)</h4><ul><li>Broker无状态。</li><li>MySQL消息数据库由DBA通过主从保证HA。</li><li>Broker定期同步元数据库中的元数据，源数据库挂，仅影响元数据管理功能，现有生产和消息无影响。</li><li>管理界面挂，仅影响元数据管理功能，现有生产和消费无影响。</li><li>生产者挂，通过Metrics监控告警提醒。</li><li>消费者挂，或者慢消费(lag监控), 通过Metrics监控告警提醒。</li></ul><h3 id="同步和异步Produce"><a href="#同步和异步Produce" class="headerlink" title="同步和异步Produce"></a>同步和异步Produce</h3><p>生产者有两种发送消息给Broker的模式，一种是异步，一种是同步。</p><p>异步发送模式性能吞吐量大于同步发送模式，但异步发送可能会丢消息，可靠性弱于同步发送消息。针对实时性和可靠性有严格要求的业务场景，以及明确要求消息落库的场景，推荐使用同步发送模式。</p><h3 id="Lag堆积监控"><a href="#Lag堆积监控" class="headerlink" title="Lag堆积监控"></a>Lag堆积监控</h3><p>介绍: <a href="https://github.com/linkedin/Burrow">https://github.com/linkedin/Burrow</a> (lag也被称为Burrow)</p>]]></content>
       
       
       
