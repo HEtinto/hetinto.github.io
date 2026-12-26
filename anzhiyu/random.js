@@ -1,3 +1,3 @@
-var posts=["2024/05/23/gdb-use-tips/","2024/05/23/linux-note/","2024/05/23/perf-performance/","2024/05/23/python-use-tips/","2024/05/29/vscode-pei-zhi-c-c-huan-jing/","2024/05/23/vim-use-tips/","2024/05/23/git-use-tips/","2024/06/06/attribute-aligned-segv/","2024/05/24/jia-gou-zhi-dao/","2024/05/23/wang-zhan-tui-jian/","2026/12/20/fen-bu-shi-jia-gou/","2026/12/20/fu-wu-qi-de-chu-shi-hua/"];function toRandomPost(){
+var posts=["2024/05/23/gdb-use-tips/","2024/05/23/linux-note/","2024/05/23/perf-performance/","2024/05/23/python-use-tips/","2024/05/29/vscode-pei-zhi-c-c-huan-jing/","2024/05/23/vim-use-tips/","2024/05/23/git-use-tips/","2024/06/06/attribute-aligned-segv/","2024/05/24/jia-gou-zhi-dao/","2024/05/23/wang-zhan-tui-jian/","2026/12/20/fen-bu-shi-jia-gou/","2026/12/20/fu-wu-qi-de-chu-shi-hua/","2026/12/20/wei-fu-wu-jia-gou/"];function toRandomPost(){
     pjax.loadUrl('/'+posts[Math.floor(Math.random() * posts.length)]);
   };

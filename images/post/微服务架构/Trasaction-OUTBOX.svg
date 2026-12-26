@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- 由 Microsoft Visio, SVG Export 生成 Trasaction-OUTBOX.svg 页-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="10.843in" height="3.99256in"
+		viewBox="0 0 780.693 287.465" xml:space="preserve" color-interpolation-filters="sRGB" class="st14">
+	<v:documentProperties v:langID="2052" v:metric="true" v:viewMarkup="false"/>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#e2efd9;stroke:#000000;stroke-width:2}
+		.st2 {fill:none;stroke:none;stroke-width:1.5}
+		.st3 {fill:#000000;font-family:微软雅黑;font-size:0.833336em;font-weight:bold}
+		.st4 {fill:#fff2cc;stroke:#000000;stroke-width:2}
+		.st5 {fill:#f2f2f2;stroke:#000000;stroke-width:2}
+		.st6 {fill:none;stroke:#000000;stroke-width:2}
+		.st7 {fill:#c55a11;font-family:微软雅黑;font-size:0.833336em;font-weight:bold}
+		.st8 {font-size:1em}
+		.st9 {marker-end:url(#mrkr4-44);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
+		.st10 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.54347826086957}
+		.st11 {fill:#fbe5d5;stroke:#000000;stroke-width:2}
+		.st12 {fill:none;stroke:#000000;stroke-width:2.25}
+		.st13 {fill:#000000;font-family:Calibri;font-size:1.16666em;font-weight:bold}
+		.st14 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr4-44" class="st10" v:arrowType="4" v:arrowSize="2" v:setback="3.68" refX="-3.68" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-1.84,-1.84) "/>
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>页-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<v:layer v:name="连接线" v:index="0"/>
+		<g id="shape50-1" v:mID="50" v:groupContext="shape" transform="translate(121.055,-245.78)">
+			<title>矩形.50</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(Basic_M.vssx)"/>
+			</v:userDefs>
+			<rect x="0" y="247.78" width="102.047" height="39.685" class="st1"/>
+		</g>
+		<g id="shape51-3" v:mID="51" v:groupContext="shape" transform="translate(129.417,-251.803)">
+			<title>矩形.51</title>
+			<desc>Order Service</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.6614" cy="273.646" width="85.33" height="27.6378"/>
+			<rect x="0" y="259.827" width="85.3228" height="27.6378" class="st2"/>
+			<text x="8.71" y="276.65" class="st3" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Order Service</text>		</g>
+		<g id="shape52-6" v:mID="52" v:groupContext="shape" transform="translate(2,-2)">
+			<title>矩形.52</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(Basic_M.vssx)"/>
+			</v:userDefs>
+			<rect x="0" y="109.575" width="377.008" height="177.89" class="st4"/>
+		</g>
+		<g id="shape53-8" v:mID="53" v:groupContext="shape" transform="translate(61.5276,-26.8819)">
+			<title>矩形.53</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(Basic_M.vssx)"/>
+			</v:userDefs>
+			<rect x="0" y="170.614" width="300.472" height="116.85" class="st5"/>
+		</g>
+		<g id="shape54-10" v:mID="54" v:groupContext="shape" transform="translate(2,-146.921)">
+			<title>矩形.54</title>
+			<desc>Database</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.6614" cy="273.646" width="85.33" height="27.6378"/>
+			<rect x="0" y="259.827" width="85.3228" height="27.6378" class="st2"/>
+			<text x="19.26" y="276.65" class="st3" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Database</text>		</g>
+		<g id="shape55-13" v:mID="55" v:groupContext="shape" transform="translate(58.6929,-109.717)">
+			<title>矩形.55</title>
+			<desc>Trasaction</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.6614" cy="273.646" width="85.33" height="27.6378"/>
+			<rect x="0" y="259.827" width="85.3228" height="27.6378" class="st2"/>
+			<text x="16.51" y="276.65" class="st3" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Trasaction</text>		</g>
+		<g id="group63-16" transform="translate(76.622,-26.8819)" v:mID="63" v:groupContext="group">
+			<title>工作表.63</title>
+			<g id="shape57-17" v:mID="57" v:groupContext="shape" transform="translate(6.874,-30.5773)">
+				<title>矩形.57</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(Basic_M.vssx)"/>
+				</v:userDefs>
+				<rect x="0" y="273.659" width="35.5011" height="13.806" class="st6"/>
+			</g>
+			<g id="shape58-19" v:mID="58" v:groupContext="shape" transform="translate(42.9477,-30.5773)">
+				<title>矩形.58</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(Basic_M.vssx)"/>
+				</v:userDefs>
+				<rect x="0" y="273.659" width="35.5011" height="13.806" class="st6"/>
+			</g>
+			<g id="shape59-21" v:mID="59" v:groupContext="shape">
+				<title>矩形.59</title>
+				<desc>ORDER table</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="42.6614" cy="273.646" width="85.33" height="27.6378"/>
+				<rect x="0" y="259.827" width="85.3228" height="27.6378" class="st2"/>
+				<text x="10.6" y="276.65" class="st3" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>ORDER table</text>			</g>
+		</g>
+		<g id="group64-24" transform="translate(203.118,-26.8819)" v:mID="64" v:groupContext="group">
+			<title>工作表.64</title>
+			<g id="shape65-25" v:mID="65" v:groupContext="shape" transform="translate(6.874,-30.5773)">
+				<title>矩形.57</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(Basic_M.vssx)"/>
+				</v:userDefs>
+				<rect x="0" y="273.659" width="35.5011" height="13.806" class="st6"/>
+			</g>
+			<g id="shape66-27" v:mID="66" v:groupContext="shape" transform="translate(42.9477,-30.5773)">
+				<title>矩形.58</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(Basic_M.vssx)"/>
+				</v:userDefs>
+				<rect x="0" y="273.659" width="35.5011" height="13.806" class="st6"/>
+			</g>
+			<g id="shape67-29" v:mID="67" v:groupContext="shape">
+				<title>矩形.59</title>
+				<desc>OUTBOX table</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="42.6614" cy="273.646" width="85.33" height="27.6378"/>
+				<rect x="0" y="259.827" width="85.3228" height="27.6378" class="st2"/>
+				<text x="6.38" y="276.65" class="st3" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>OUTBOX table</text>			</g>
+		</g>
+		<g id="shape68-32" v:mID="68" v:groupContext="shape" transform="translate(115.386,-84.5591)">
+			<title>矩形.68</title>
+			<desc>INSET,UPDATE DELETE</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.6614" cy="273.646" width="85.33" height="27.6378"/>
+			<rect x="0" y="259.827" width="85.3228" height="27.6378" class="st2"/>
+			<text x="5.45" y="270.65" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>INSET,UPDATE<v:newlineChar/><tspan
+						x="24.27" dy="1.2em" class="st8">DELETE</tspan></text>		</g>
+		<g id="shape69-36" v:mID="69" v:groupContext="shape" transform="translate(200.425,-107.236)">
+			<title>矩形.69</title>
+			<desc>INSERT</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.6614" cy="273.646" width="85.33" height="27.6378"/>
+			<rect x="0" y="259.827" width="85.3228" height="27.6378" class="st2"/>
+			<text x="24.26" y="276.65" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>INSERT</text>		</g>
+		<g id="shape70-39" v:mID="70" v:groupContext="shape" v:layerMember="0" transform="translate(172.079,-245.78)">
+			<title>动态连接线.70</title>
+			<path d="M0 287.46 L-66.68 451.75" class="st9"/>
+		</g>
+		<g id="shape71-45" v:mID="71" v:groupContext="shape" v:layerMember="0" transform="translate(172.079,-245.78)">
+			<title>动态连接线.71</title>
+			<path d="M0 287.46 L52.31 451.46" class="st9"/>
+		</g>
+		<g id="shape74-50" v:mID="74" v:groupContext="shape" transform="translate(495.228,-72.8661)">
+			<title>矩形.74</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(Basic_M.vssx)"/>
+			</v:userDefs>
+			<rect x="0" y="247.78" width="102.047" height="39.685" class="st11"/>
+		</g>
+		<g id="shape75-52" v:mID="75" v:groupContext="shape" transform="translate(503.591,-78.8898)">
+			<title>矩形.75</title>
+			<desc>Message Relay</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.6614" cy="273.646" width="85.33" height="27.6378"/>
+			<rect x="0" y="259.827" width="85.3228" height="27.6378" class="st2"/>
+			<text x="5.42" y="276.65" class="st3" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Message Relay</text>		</g>
+		<g id="shape76-55" v:mID="76" v:groupContext="shape" transform="translate(676.646,-72.8661)">
+			<title>矩形.76</title>
+			<desc>MQ</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(Basic_M.vssx)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="51.0236" cy="267.622" width="102.05" height="39.685"/>
+			<rect x="0" y="247.78" width="102.047" height="39.685" class="st4"/>
+			<text x="41.79" y="270.66" class="st3" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>MQ</text>		</g>
+		<g id="shape78-58" v:mID="78" v:groupContext="shape" v:layerMember="0" transform="translate(379.008,-84.7402)">
+			<title>动态连接线.78</title>
+			<path d="M0 281.26 L105.18 279.66" class="st9"/>
+		</g>
+		<g id="shape79-63" v:mID="79" v:groupContext="shape" v:layerMember="0" transform="translate(597.276,-85.622)">
+			<title>动态连接线.79</title>
+			<path d="M0 280.38 L68.33 280.38" class="st9"/>
+		</g>
+		<g id="shape80-68" v:mID="80" v:groupContext="shape" transform="translate(390.205,-50.5433)">
+			<title>矩形.80</title>
+			<desc>Read OUTBOX table</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.6614" cy="273.646" width="85.33" height="27.6378"/>
+			<rect x="0" y="259.827" width="85.3228" height="27.6378" class="st2"/>
+			<text x="30.05" y="264.65" class="st3" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Read<v:newlineChar/><tspan
+						x="20.55" dy="1.2em" class="st8">OUTBOX<v:newlineChar/></tspan><tspan x="29.98" dy="1.2em" class="st8">table</tspan></text>		</g>
+		<g id="shape81-73" v:mID="81" v:groupContext="shape" transform="translate(591.323,-61.8819)">
+			<title>矩形.81</title>
+			<desc>Publish</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.6614" cy="273.646" width="85.33" height="27.6378"/>
+			<rect x="0" y="259.827" width="85.3228" height="27.6378" class="st2"/>
+			<text x="24.15" y="276.65" class="st3" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Publish</text>		</g>
+		<g id="shape82-76" v:mID="82" v:groupContext="shape" transform="translate(330.92,-113.969)">
+			<title>圆形</title>
+			<desc>1</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(Basic_M.vssx)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="8.98481" cy="278.48" width="15.73" height="13.4772"/>
+			<path d="M0 278.48 A8.98481 8.98481 0 1 1 17.97 278.48 A8.98481 8.98481 0 0 1 0 278.48 Z" class="st12"/>
+			<text x="5.44" y="282.68" class="st13" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>1</text>		</g>
+		<g id="shape84-79" v:mID="84" v:groupContext="shape" transform="translate(426.235,-106.401)">
+			<title>圆形.84</title>
+			<desc>2</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(Basic_M.vssx)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="8.98481" cy="278.48" width="15.73" height="13.4772"/>
+			<path d="M0 278.48 A8.98481 8.98481 0 1 1 17.97 278.48 A8.98481 8.98481 0 0 1 0 278.48 Z" class="st12"/>
+			<text x="5.44" y="282.68" class="st13" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>2</text>		</g>
+		<g id="shape85-82" v:mID="85" v:groupContext="shape" transform="translate(619.953,-101.213)">
+			<title>圆形.85</title>
+			<desc>3</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(Basic_M.vssx)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="8.98481" cy="278.48" width="15.73" height="13.4772"/>
+			<path d="M0 278.48 A8.98481 8.98481 0 1 1 17.97 278.48 A8.98481 8.98481 0 0 1 0 278.48 Z" class="st12"/>
+			<text x="5.44" y="282.68" class="st13" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>3</text>		</g>
+	</g>
+</svg>

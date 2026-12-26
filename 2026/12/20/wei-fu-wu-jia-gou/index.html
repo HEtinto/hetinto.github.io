@@ -1,0 +1,547 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"><title>微服务架构 | 喻建明的个人博客</title><meta name="keywords" content="微服务"><meta name="author" content="yujianming"><meta name="copyright" content="yujianming"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#f7f9fe"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-touch-fullscreen" content="yes"><meta name="apple-mobile-web-app-title" content="微服务架构"><meta name="application-name" content="微服务架构"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="#f7f9fe"><meta property="og:type" content="article"><meta property="og:title" content="微服务架构"><meta property="og:url" content="https://hetinto.github.io/2026/12/20/wei-fu-wu-jia-gou/index.html"><meta property="og:site_name" content="喻建明的个人博客"><meta property="og:description" content="微服务架构资讯"><meta property="og:locale" content="en"><meta property="og:image" content="https://hetinto.github.io/images/post/1.png"><meta property="article:author" content="yujianming"><meta property="article:tag"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://hetinto.github.io/images/post/1.png"><meta name="description" content="微服务架构资讯"><link rel="shortcut icon" href="/favicon.ico"><link rel="canonical" href="https://hetinto.github.io/2026/12/20/wei-fu-wu-jia-gou/"><link rel="preconnect" href="//cdn.cbd.int"/><meta name="google-site-verification" content="xxx"/><meta name="baidu-site-verification" content="code-xxx"/><meta name="msvalidate.01" content="xxx"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.cbd.int/node-snackbar@0.1.16/dist/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.cbd.int/@fancyapps/ui@6.1.6/dist/fancybox/fancybox.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
+  linkPageTop: undefined,
+  peoplecanvas: {"enable":true,"img":"https://upload-bbs.miyoushe.com/upload/2024/07/27/125766904/ba62475f396df9de3316a08ed9e65d86_5680958632268053399..png"},
+  postHeadAiDescription: {"enable":true,"gptName":"AnZhiYu","mode":"local","switchBtn":false,"btnLink":"https://afdian.net/item/886a79d4db6711eda42a52540025c377","randomNum":3,"basicWordCount":1000,"key":"xxxx","Referer":"https://xx.xx/"},
+  diytitle: {"enable":true,"leaveTitle":"w(ﾟДﾟ)w 不要走！再看看嘛！","backTitle":"♪(^∇^*)欢迎肥来！"},
+  LA51: undefined,
+  greetingBox: undefined,
+  twikooEnvId: '',
+  commentBarrageConfig:undefined,
+  music_page_default: "nav_music",
+  root: '/',
+  preloader: {"source":3},
+  friends_vue_info: undefined,
+  navMusic: true,
+  mainTone: undefined,
+  authorStatus: undefined,
+  algolia: undefined,
+  localSearch: undefined,
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"简","rightMenuMsgToTraditionalChinese":"转为繁体","rightMenuMsgToSimplifiedChinese":"转为简体"},
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":330},
+  copy: {
+    success: 'Copy successfully',
+    error: 'Copy error',
+    noSupport: 'The browser does not support'
+  },
+  relativeDate: {
+    homepage: false,
+    simplehomepage: true,
+    post: false
+  },
+  runtime: 'days',
+  date_suffix: {
+    just: 'Just',
+    min: 'minutes ago',
+    hour: 'hours ago',
+    day: 'days ago',
+    month: 'months ago'
+  },
+  copyright: {"copy":true,"copyrightEbable":false,"limitCount":50,"languages":{"author":"Author: yujianming","link":"Link: ","source":"Source: 喻建明的个人博客","info":"Copyright is owned by the author. For commercial reprints, please contact the author for authorization. For non-commercial reprints, please indicate the source.","copySuccess":"Copy success, copy and reprint please mark the address of this article"}},
+  lightbox: 'fancybox',
+  Snackbar: {"chs_to_cht":"Traditional Chinese Activated Manually","cht_to_chs":"Simplified Chinese Activated Manually","day_to_night":"Dark Mode Activated Manually","night_to_day":"Light Mode Activated Manually","bgLight":"#425AEF","bgDark":"#1f1f1f","position":"top-center"},
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.cbd.int/flickr-justified-gallery@2.2.0/dist/fjGallery.min.js',
+      css: 'https://cdn.cbd.int/flickr-justified-gallery@2.2.0/dist/fjGallery.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: true,
+  isAnchor: false,
+  shortcutKey: undefined,
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  configTitle: '喻建明的个人博客',
+  title: '微服务架构',
+  postAI: '',
+  pageFillDescription: '1.微服务的四大技术难题, 1.1 数据一致性分发, 模式一：事务性发件箱(Transactional Outbox), 模式二：变更数据捕获(Change Data Capture CDC), 1.2 数据聚合Join, 模式一：API组合模式(API Compositionx2F内存Join), 模式二：数据冗余(宽表x2F字段快照), 模式三：CQRS模式(命令查询职责分离), 模式四：数据联邦与物化视图(现代数据库方案), 模式五：前端聚合（Client-side Composition）, 技术方案对比, 1.3 分布式事务, 微服务时代的事务处理原则, Seata, Uber Cadence, 1.4 单体系统解耦拆分, 进行解耦拆分的时机, 拆分技术1 - 接口收口, 迁移技术2 - 数据库迁移, 迁移技术3 - 数据分发去Join, 拆分迁移关键总结, 2.如何解决微服务的数据一致性分发问题, 3.如何解决微服务的数据聚合Join问题, 4.如何解决微服务的分布式事务问题, 5.阿里分布式事务中间件Seata, 6.Uber微服务编排引擎Cadence, 7.如何理解Uber Cadence的架构设计, 8.如何实现遗留系统的解耦拆分, 9.拍拍贷系统拆分项目案例, 10.CQRSx2FCDC技术在线Netflix的实践微服务的四大技术难题数据一致性分发场景数据复制支持数据库拆分迁移实现去数据库实现分布式事务流计算大数据审计日志历史归档模式一事务性发件箱假设要写入一条新订单首先向写入一条订单数据再向写入一条更新记录然后向表中写入一条订单新增记录其中负责拉取中的新数据并发送给如果写入成功会将该消息标记为已消费如果发送消息到失败则会一直发送直到成功因此可能会收到重复的消息要做消息的去重参考实现模式二变更数据捕获变更数据捕获是一种只捕获数据库中已经提交的数据变更并将这些变更按顺序传递给下游系统的技术它不同于定时全量同步不需要每次扫描或复制整张表而是把数据库的变更转化为事件流用于数据同步数仓数据湖入仓缓存更新微服务事件驱动审计和实时分析等场景经典链路业务数据库产生捕获器读取变更消息队列事件总线下游同步计算缓存搜索审计等消费者常见实现方式基于事务日志捕获器异步解析日志不需要在业务事务中额外写审计表因此对源库事务的侵入通常较小也能获得较完整的变更序列但它仍有成本需要开启相应日志和补充日志日志格式随数据库版本变化消费不及时可能导致日志保留时间延长磁盘膨胀甚至影响数据库正常运行基于触发器在源表上创建触发器当数据发生增删改时将变更写入审计表影子表或消息队列优点是实现直观数据库支持广泛并且可以在事务内记录变更缺点是每次写入都可能产生额外的表写入锁竞争和事务耗时触发器过多后维护调试和变更也会变得复杂如果变更记录与业务事务强绑定源库故障或事务回滚时的一致性更容易保证但业务写入性能会受到直接影响基于时间戳版本号或状态字段这种方式实现简单不依赖日志访问权限但它存在明显限制需要所有表都有可靠的更新时间或版本字段时钟回拨批量更新人工修改时间字段可能造成漏数或重复硬删除通常无法被捕获高频轮询会消耗源库和连接资源只能在轮询周期结束后发现变更延迟较高软删除可以通过或字段部分弥补但这要求业务约定统一且无法覆盖物理删除快照对比定期复制或读取两份快照通过主键校验和或差异比较推断新增更新和删除它适合没有时间戳没有日志访问权限也无法修改表结构的老旧系统但成本高延迟大删除只能通过新快照中缺少某行间接推断而且大表全量比较会带来明显的源库压力数据聚合模式一组合模式内存由一个聚合层通常是服务或聚合微服务并发调用多个下游微服务的接口拿到数据后在内存中完成和组装常见实现后端聚合使用或并发请求各服务网关聚合引入如或的编排能力由前端按需声明要聚合的字段优点强实时性直接查源服务架构简单无需额外的数据存储和同步链路缺点分页和排序噩梦如果查订单列表并按用户等级排序或筛选内存必须拉取全量数据极易导致或超时网络开销大性能瓶颈存在木桶效应整体耗时取决于最慢的那个服务且查询问题突出可用性降低强依赖多个下游服务任何一个挂掉都可能影响整体响应适用场景详情页查询如订单详情订单用户商品低并发后台管理查询无跨服务分页筛选要求的场景模式二数据冗余宽表字段快照在核心服务的数据库表中直接冗余存储其他服务的高频查询字段例如在订单表中不仅存还直接存和两种同步策略快照型不更新如订单里的下单时商品价格收货地址这类数据天生就是历史快照源头改了订单也不该改最适合冗余实时同步型需更新如商品名称用户昵称当用户服务修改昵称时发送事件如订单服务消费事件并异步更新本地的冗余字段优点查询性能极高直接单表搞定完美支持分页排序和过滤消除跨服务网络调用系统可用性高缺点数据存在最终一致性延迟破坏了一定的数据库范式写放大源数据修改需要广播更新多个服务适用场景绝大多数高频列表页查询只需要冗余少量高频字段通常是个字段且允许短暂延迟的业务模式三模式命令查询职责分离当数据需要复杂的跨服务多维度筛选聚合统计时将写操作和读操作彻底分离写操作依然打到各个微服务的源数据库同时通过如或业务将变更数据实时同步到一个专门的读模型库中常见读库选型最常见将订单用户商品数据成大宽表文档写入轻松应对海量数据的多条件组合查询全文检索分页和聚合统计适合报表大盘分析复杂关联统计适合固定维度超高并发的缓存视图读取优点读写彻底解耦复杂查询不会拖垮核心交易库性能极其强大能支撑海量数据和任意维度的筛选缺点架构复杂度飙升需要维护同步链路数据清洗逻辑死信队列和数据对账机制最终一致性源库写入到可查通常有几百毫秒到几秒的延迟存储成本增加数据存了两份适用场景电商订单中心支持按商品名买家名时间状态等多维检索搜索引擎数据分析后台模式四数据联邦与物化视图现代数据库方案如果不想自己写大量的同步代码近年来新兴的数据库和查询引擎提供了更优雅的解法流式物化视图如直接订阅多个微服务数据库的用定义好逻辑引擎会持续在流中计算并维护一张实时更新的宽表物化视图供业务直接查询联邦查询引擎如不移动数据直接用跨多个不同的数据库等实时执行但延迟通常在秒级仅适合后台分析低频报表不适合高并发端接口模式五前端聚合将聚合逻辑下推到前端页面先渲染主数据如订单列表再由前端异步分批调用用户服务商品服务补充展示信息优点后端微服务彻底解耦首屏主内容渲染快可配合骨架屏缺点客户端网络开销大弱网环境下体验差且容易产生安全和数据裁剪问题适用场景信息流页面非核心区域的异步加载如猜你喜欢评论区的用户头像和徽章技术方案对比分布式事务微服务时代的事务处理原则假定网络或者服务不可靠将全局事务建模成一组本地事务引入事务补偿机制处理失败场景事务始终处在一种明确的状态不管成功还是失败最终一致考虑隔离性考虑幂等性异步响应式尽量避免直接同步调用是阿里巴巴开源分布式事务中间件在中一个全局分布式事务是由若干个本地分支事务组成的角色事务协调器维护全局事务的运行状态驱动全局事务的提交或回滚事务管理器控制全局事务的边界负责开启一个全局事务并最终负责发起全局提交或全局回滚资源管理器控制分支事务负责分支事务的注册状态汇报并驱动分支本地事务的提交和回滚高可用部署例子支持框架数据库和模式自定义框架数据库和等模式推荐异步长事务参考文档是一款开源微服务分布式编排引擎主要面向异步长事务场景核心处理引擎是异步的编程模式活动任务处理器微服务分支事务执行者工作流编排流程分布式事务流程长短事务都支持工作流启动触发启动发信号查询同步异步都支持功能支持运行任何应用程序代码支持是长期运行的任务支持异步执行根据设置的重试策略进行自动重试支持路由到指定的主机或进程通过队列派遣任务执行支持对进行限流支持对进行限流功能支持虚拟对象技术支持事务对活动进行编排支持接收外部事务并响应有状态包含局部变量和栈支持长期运行支持持久化的时钟工作流查询参考长事务案例送餐服务长事务案例司机积分服务更多同步异步执行样例进阶学习源码可以从早期看起单体系统解耦拆分进行解耦拆分的时机研发速度单体耦合系统造成交付效率低下团队之间相互依赖无法独立交付新人上手产出很慢扩展无法再对单体系统进行垂直扩展系统的某些部分需要独立扩展能力部署系统的某些部分需要独立部署能力单体发布太慢太复杂风险太高拆分技术接口收口不能让应用直接去访问数据库要通过接口去访问这一步做到了后面才能将数据库进行拆分应用老收口后应用服务接口老迁移技术数据库迁移在接口收口完成后应用不再直接访问数据库而是通过接口去访问此时可以进行数据库迁移常用技术是采用服务接口层双写来实现的第一步对于写入的数据要同时写入新老对于读操作只读老同时由于老中有新没有的数据这部分数据需要补偿到新中可以找个时间将老中的数据全量导入新第二步服务层同时读写新老两边都是读写但是从新中读取的数据只是用于比对不会发送给调用方经过一段时间的对比发现新老数据一致了即可第三步服务层读写新老只写经过一段时间证明对新的读写没问题了即可第四步服务接口只读写新不再读写老迁移技术数据分发去通过数据分发反正规化的方式去消除如果一个数据依赖于一个待迁移的数据库那么就分发一份数据给它此时业务方也要调整一些业务查询的逻辑拆分迁移关键总结接口收口双写迁移增量可回滚数据补偿比对数据分发去计划梳理沟通监控如何解决微服务的数据一致性分发问题如何解决微服务的数据聚合问题如何解决微服务的分布式事务问题阿里分布式事务中间件微服务编排引擎如何理解的架构设计如何实现遗留系统的解耦拆分拍拍贷系统拆分项目案例技术在线的实践',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-26 16:21:42',
+  postMainColor: '',
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+      win.saveToLocal = {
+        set: (key, value, ttl) => {
+          if (ttl === 0) return
+          const now = Date.now()
+          const expiry = now + ttl * 86400000
+          const item = {
+            value,
+            expiry
+          }
+          localStorage.setItem(key, JSON.stringify(item))
+        },
+      
+        get: key => {
+          const itemStr = localStorage.getItem(key)
+      
+          if (!itemStr) {
+            return undefined
+          }
+          const item = JSON.parse(itemStr)
+          const now = Date.now()
+      
+          if (now > item.expiry) {
+            localStorage.removeItem(key)
+            return undefined
+          }
+          return item.value
+        }
+      }
+    
+      win.getScript = (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        script.onerror = reject
+        script.onload = script.onreadystatechange = function() {
+          const loadState = this.readyState
+          if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+          script.onload = script.onreadystatechange = null
+          resolve()
+        }
+
+        Object.keys(attr).forEach(key => {
+          script.setAttribute(key, attr[key])
+        })
+
+        document.head.appendChild(script)
+      })
+    
+      win.getCSS = (url, id = false) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onerror = reject
+        link.onload = link.onreadystatechange = function() {
+          const loadState = this.readyState
+          if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+          link.onload = link.onreadystatechange = null
+          resolve()
+        }
+        document.head.appendChild(link)
+      })
+    
+      win.activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#18171d')
+        }
+      }
+      win.activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f7f9fe')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          const now = new Date()
+          const hour = now.getHours()
+          const isNight = hour <= 6 || hour >= 18
+          if (t === undefined) isNight ? activateDarkMode() : activateLightMode()
+          else if (t === 'light') activateLightMode()
+          else activateDarkMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+      const detectApple = () => {
+        if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+          document.documentElement.classList.add('apple')
+        }
+      }
+      detectApple()
+    })(window)</script><meta name="generator" content="Hexo 8.1.2"><link rel="alternate" href="/atom.xml" title="喻建明的个人博客" type="application/atom+xml">
+<link rel="stylesheet" href="/css/prism-tomorrow.css" type="text/css"></head><body data-type="anzhiyu"><div id="web_bg"></div><div id="an_music_bg"></div><div id="loading-box" onclick="document.getElementById(&quot;loading-box&quot;).classList.add(&quot;loaded&quot;)"><div class="loading-bg"><img class="loading-img nolazyload" alt="加载头像" src="https://npm.elemecdn.com/anzhiyu-blog-static@1.0.4/img/avatar.jpg"/><div class="loading-image-dot"></div></div></div><script>const preloader = {
+  endLoading: () => {
+    document.getElementById('loading-box').classList.add("loaded");
+  },
+  initLoading: () => {
+    document.getElementById('loading-box').classList.remove("loaded")
+  }
+}
+window.addEventListener('load',()=> { preloader.endLoading() })
+setTimeout(function(){preloader.endLoading();},10000)
+
+if (true) {
+  document.addEventListener('pjax:send', () => { preloader.initLoading() })
+  document.addEventListener('pjax:complete', () => { preloader.endLoading() })
+}</script><link rel="stylesheet" href="https://cdn.cbd.int/anzhiyu-theme-static@1.1.10/progress_bar/progress_bar.css"/><script async="async" src="https://cdn.cbd.int/pace-js@1.2.4/pace.min.js" data-pace-options="{ &quot;restartOnRequestAfter&quot;:false,&quot;eventLag&quot;:false}"></script><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><div id="nav-group"><span id="blog_name"><a id="site-name" href="/" accesskey="h"><div class="title">喻建明的个人博客</div><i class="anzhiyufont anzhiyu-icon-house-chimney"></i></a></span><div class="mask-name-container"><div id="name-container"><a id="page-name" href="javascript:anzhiyu.scrollToDest(0, 500)">PAGE_NAME</a></div></div><div id="menus"></div><div id="nav-right"><div class="nav-button" id="randomPost_button"><a class="site-page" onclick="toRandomPost()" title="Random Post" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-dice"></i></a></div><input id="center-console" type="checkbox"/><label class="widget" for="center-console" title="Console" onclick="anzhiyu.switchConsole();"><i class="left"></i><i class="widget center"></i><i class="widget right"></i></label><div id="console"><div class="console-card-group-reward"><ul class="reward-all console-card"><li class="reward-item"><a href="/images/donate/wechat.jpg" target="_blank"><img class="post-qr-code-img" alt="微信" src="/images/donate/wechat.jpg"/></a><div class="post-qr-code-desc">微信</div></li><li class="reward-item"><a href="/images/donate/alipay.jpg" target="_blank"><img class="post-qr-code-img" alt="支付宝" src="/images/donate/alipay.jpg"/></a><div class="post-qr-code-desc">支付宝</div></li></ul></div><div class="console-card-group"><div class="console-card-group-left"><div class="console-card" id="card-newest-comments"><div class="card-content"><div class="author-content-item-tips">Interaction</div><span class="author-content-item-title"> Newest Comments</span></div><div class="aside-list"><span>loading...</span></div></div></div><div class="console-card-group-right"><div class="console-card tags"><div class="card-content"><div class="author-content-item-tips">Interests</div><span class="author-content-item-title">Find your area of interest</span><div class="card-tags"><div class="item-headline"></div><div class="card-tag-cloud"><a href="/tags/Debug/" style="font-size: 1.05rem;">Debug<sup>1</sup></a><a href="/tags/Git/" style="font-size: 1.05rem;">Git<sup>1</sup></a><a href="/tags/Linux-Software/" style="font-size: 1.05rem;">Linux Software<sup>1</sup></a><a href="/tags/Performance/" style="font-size: 1.05rem;">Performance<sup>1</sup></a><a href="/tags/Python/" style="font-size: 1.05rem;">Python<sup>1</sup></a><a href="/tags/%E5%88%86%E5%B8%83%E5%BC%8F/" style="font-size: 1.05rem;">分布式<sup>1</sup></a><a href="/tags/%E5%BE%AE%E6%9C%8D%E5%8A%A1/" style="font-size: 1.05rem;">微服务<sup>1</sup></a></div></div><hr/></div></div><div class="console-card history"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-box-archiv"></i><span>Articles</span></div><div class="card-archives"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-archive"></i><span>Archives</span></div><ul class="card-archive-list"><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2026/12/"><span class="card-archive-list-date">December 2026</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">3</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2024/06/"><span class="card-archive-list-date">June 2024</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">1</span><span>篇</span></div></a></li><li class="card-archive-list-item"><a class="card-archive-list-link" href="/archives/2024/05/"><span class="card-archive-list-date">May 2024</span><div class="card-archive-list-count-group"><span class="card-archive-list-count">9</span><span>篇</span></div></a></li></ul></div><hr/></div></div></div><div class="button-group"><div class="console-btn-item"><a class="darkmode_switchbutton" title="Toggle Display Mode" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-moon"></i></a></div><div class="console-btn-item" id="consoleHideAside" onclick="anzhiyu.hideAsideBtn()" title="Toggle Sidebar"><a class="asideSwitch"><i class="anzhiyufont anzhiyu-icon-arrows-left-right"></i></a></div><div class="console-btn-item" id="consoleMusic" onclick="anzhiyu.musicToggle()" title="Toggle Music"><a class="music-switch"><i class="anzhiyufont anzhiyu-icon-music"></i></a></div></div><div class="console-mask" onclick="anzhiyu.hideConsole()" href="javascript:void(0);"></div></div><div class="nav-button" id="nav-totop"><a class="totopbtn" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-arrow-up"></i><span id="percent" onclick="anzhiyu.scrollToDest(0,500)">0</span></a></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);" title="Toggle"><i class="anzhiyufont anzhiyu-icon-bars"></i></a></div></div></div></nav><div id="post-info"><div id="post-firstinfo"><div class="meta-firstline"><a class="post-meta-original">原创</a><span class="article-meta tags"><a class="article-meta__tags" href="/tags/%E5%BE%AE%E6%9C%8D%E5%8A%A1/" tabindex="-1" itemprop="url"> <span> <i class="anzhiyufont anzhiyu-icon-hashtag"></i>微服务</span></a></span></div></div><h1 class="post-title" itemprop="name headline">微服务架构</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="anzhiyufont anzhiyu-icon-calendar-days post-meta-icon"></i><span class="post-meta-label">Created</span><time class="post-meta-date-created" itemprop="dateCreated datePublished" datetime="2026-12-19T16:00:00.000Z" title="Created 2026-12-20 00:00:00">2026-12-20</time><span class="post-meta-separator"></span><i class="anzhiyufont anzhiyu-icon-history post-meta-icon"></i><span class="post-meta-label">Updated</span><time class="post-meta-date-updated" itemprop="dateCreated datePublished" datetime="2026-12-26T08:21:42.275Z" title="Updated 2026-12-26 16:21:42">2026-12-26</time></span></div><div class="meta-secondline"><span class="post-meta-separator">       </span><span class="post-meta-position" title="作者IP属地为长沙"><i class="anzhiyufont anzhiyu-icon-location-dot"></i>长沙</span></div></div></div><section class="main-hero-waves-area waves-area"><svg class="waves-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave" d="M -160 44 c 30 0 58 -18 88 -18 s 58 18 88 18 s 58 -18 88 -18 s 58 18 88 18 v 44 h -352 Z"></path></defs><g class="parallax"><use href="#gentle-wave" x="48" y="0"></use><use href="#gentle-wave" x="48" y="3"></use><use href="#gentle-wave" x="48" y="5"></use><use href="#gentle-wave" x="48" y="7"></use></g></svg></section><div id="post-top-cover"><img class="nolazyload" id="post-top-bg" src="/images/post/1.png"></div></header><main id="blog-container"><div class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container" itemscope itemtype="https://hetinto.github.io/2026/12/20/wei-fu-wu-jia-gou/"><header><a href="/tags/%E5%BE%AE%E6%9C%8D%E5%8A%A1/" tabindex="-1" itemprop="url">微服务</a><h1 id="CrawlerTitle" itemprop="name headline">微服务架构</h1><span itemprop="author" itemscope itemtype="http://schema.org/Person">yujianming</span><time itemprop="dateCreated datePublished" datetime="2026-12-19T16:00:00.000Z" title="Created 2026-12-20 00:00:00">2026-12-20</time><time itemprop="dateCreated datePublished" datetime="2026-12-26T08:21:42.275Z" title="Updated 2026-12-26 16:21:42">2026-12-26</time></header><h2 id="1-微服务的四大技术难题"><a href="#1-微服务的四大技术难题" class="headerlink" title="1.微服务的四大技术难题"></a>1.微服务的四大技术难题</h2><h3 id="1-1-数据一致性分发"><a href="#1-1-数据一致性分发" class="headerlink" title="1.1 数据一致性分发"></a>1.1 数据一致性分发</h3><p>场景</p>
+<ul>
+<li>数据复制</li>
+<li>支持数据库拆分迁移</li>
+<li>实现CQRS&#x2F;去数据库Join</li>
+<li>实现分布式事务</li>
+<li>流计算</li>
+<li>大数据BI&#x2F;AI</li>
+<li>审计日志&#x2F;历史归档</li>
+</ul>
+<h4 id="模式一：事务性发件箱-Transactional-Outbox"><a href="#模式一：事务性发件箱-Transactional-Outbox" class="headerlink" title="模式一：事务性发件箱(Transactional Outbox)"></a>模式一：事务性发件箱(Transactional Outbox)</h4><p>假设OrderService要写入一条新订单，首先向ORDER table写入一条订单数据，再向OUTBOX table写入一条更新记录，然后向OUTBOX表中写入一条订单新增记录，其中MessageReplay负责拉取OUTBOX table中的新数据并发送给MQ；如果写入MQ成功，MessageRelay会将该消息标记为已消费，如果MessageRelay发送消息到MQ失败，则会一直发送直到成功，因此MQ可能会收到重复的消息，要做消息的去重。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/../images/post/%E5%BE%AE%E6%9C%8D%E5%8A%A1%E6%9E%B6%E6%9E%84/Trasaction-OUTBOX.svg" alt="Trasaction OUTBOX"></p>
+<p><strong>Trasactional OUTBOX参考实现~Killbill Common Queue</strong></p>
+<p><a target="_blank" rel="noopener" href="https://github.com/killbill/killbill-commons/tree/master/queue">Killbill Common Queue</a></p>
+<h4 id="模式二：变更数据捕获-Change-Data-Capture-CDC"><a href="#模式二：变更数据捕获-Change-Data-Capture-CDC" class="headerlink" title="模式二：变更数据捕获(Change Data Capture, CDC)"></a>模式二：变更数据捕获(Change Data Capture, CDC)</h4><p><strong>变更数据捕获（Change Data Capture，CDC）</strong> 是一种只捕获数据库中已经提交的数据变更（INSERT、UPDATE、DELETE），并将这些变更按顺序传递给下游系统的技术。</p>
+<p>它不同于定时全量同步：不需要每次扫描或复制整张表，而是把数据库的变更转化为事件流，用于数据同步、数仓 &#x2F; 数据湖入仓、缓存更新、微服务事件驱动、审计和实时分析等场景<a target="_blank" rel="noopener" href="https://www.ibm.com/think/topics/change-data-capture">IBM</a><a target="_blank" rel="noopener" href="https://aws.amazon.com/cn/what-is/change-data-capture/">Amazon Web Services (AWS)</a>。</p>
+<p>经典链路：业务数据库-&gt;产生INSERT&#x2F;UPDATE&#x2F;DELETE-&gt;CDC捕获器读取变更-&gt;消息队列&#x2F;事件总线-&gt;下游同步、计算、缓存、搜索、审计等消费者。</p>
+<p><strong>常见实现方式</strong></p>
+<ol>
+<li>基于事务日志</li>
+</ol>
+<p>捕获器异步解析日志，不需要在业务事务中额外写审计表，因此对源库事务的侵入通常较小，也能获得较完整的变更序列。<br>但它仍有成本：需要开启相应日志和补充日志，日志格式随数据库版本变化，消费不及时可能导致日志保留时间延长、磁盘膨胀，甚至影响数据库正常运行<a target="_blank" rel="noopener" href="https://www.confluent.io/fr-fr/learn/change-data-capture/">Confluent</a>。</p>
+<ol start="2">
+<li>基于触发器</li>
+</ol>
+<p>在源表上创建触发器，当数据发生增删改时，将变更写入审计表、影子表或消息队列。</p>
+<p>优点是实现直观、数据库支持广泛，并且可以在事务内记录变更。缺点是每次写入都可能产生额外的表写入、锁竞争和事务耗时；触发器过多后，维护、调试和 Schema 变更也会变得复杂。</p>
+<p>如果变更记录与业务事务强绑定，源库故障或事务回滚时的一致性更容易保证，但业务写入性能会受到直接影响<a target="_blank" rel="noopener" href="https://www.datacamp.com/tr/blog/change-data-capture">DataCamp</a><a target="_blank" rel="noopener" href="https://aws.amazon.com/cn/what-is/change-data-capture/">Amazon Web Services (AWS)</a>。</p>
+<ol start="3">
+<li>基于时间戳、版本号或状态字段</li>
+</ol>
+<p>这种方式实现简单，不依赖日志访问权限。但它存在明显限制：</p>
+<ul>
+<li>需要所有表都有可靠的更新时间或版本字段；</li>
+<li>时钟回拨、批量更新、人工修改时间字段可能造成漏数或重复；</li>
+<li>硬删除通常无法被捕获；</li>
+<li>高频轮询会消耗源库 CPU、IO 和连接资源；</li>
+<li>只能在轮询周期结束后发现变更，延迟较高。</li>
+</ul>
+<p>软删除可以通过 <code>deleted</code> 或 <code>is_deleted</code> 字段部分弥补，但这要求业务约定统一，且无法覆盖物理删除。</p>
+<ol start="4">
+<li>快照对比</li>
+</ol>
+<p>定期复制或读取两份快照，通过主键、校验和或差异比较推断新增、更新和删除。</p>
+<p>它适合没有时间戳、没有日志访问权限，也无法修改表结构的老旧系统。但成本高、延迟大，删除只能通过 “新快照中缺少某行” 间接推断，而且大表全量比较会带来明显的源库压力。</p>
+<h3 id="1-2-数据聚合Join"><a href="#1-2-数据聚合Join" class="headerlink" title="1.2 数据聚合Join"></a>1.2 数据聚合Join</h3><h4 id="模式一：API组合模式-API-Composition-内存Join"><a href="#模式一：API组合模式-API-Composition-内存Join" class="headerlink" title="模式一：API组合模式(API Composition&#x2F;内存Join)"></a>模式一：API组合模式(API Composition&#x2F;内存Join)</h4><p>由一个聚合层（通常是 API Gateway、BFF 服务或聚合微服务）并发调用多个下游微服务的接口，拿到数据后在内存中完成 Join 和组装。</p>
+<p>常见实现：</p>
+<p>后端聚合：使用 Java CompletableFuture、Go goroutine 或 Promise.all 并发请求各服务。</p>
+<p>网关&#x2F;GraphQL 聚合：引入 GraphQL（如 Apollo Federation）或 API Gateway 的编排能力，由前端按需声明要聚合的字段。</p>
+<p>优点：</p>
+<p>强实时性（直接查源服务）。</p>
+<p>架构简单，无需额外的数据存储和同步链路。</p>
+<p>缺点：</p>
+<p>分页和排序噩梦：如果查“订单列表”并按“用户等级”排序或筛选，内存 Join 必须拉取全量数据，极易导致 OOM 或超时。</p>
+<p>网络开销大 &amp; 性能瓶颈：存在“木桶效应”（整体耗时取决于最慢的那个服务），且 N+1 查询问题突出。</p>
+<p>可用性降低：强依赖多个下游服务，任何一个挂掉都可能影响整体响应。</p>
+<p>适用场景： 详情页查询（如订单详情 &#x3D; 订单 + 用户 + 商品）、低并发后台管理查询、无跨服务分页筛选要求的场景。</p>
+<h4 id="模式二：数据冗余-宽表-字段快照"><a href="#模式二：数据冗余-宽表-字段快照" class="headerlink" title="模式二：数据冗余(宽表&#x2F;字段快照)"></a>模式二：数据冗余(宽表&#x2F;字段快照)</h4><p>在核心服务的数据库表中，直接冗余存储其他服务的高频查询字段。例如：在 order（订单）表中，不仅存 user_id，还直接存 user_name 和 user_avatar。</p>
+<p>两种同步策略：</p>
+<p>快照型（不更新）：如订单里的“下单时商品价格”、“收货地址”。这类数据天生就是历史快照，源头改了订单也不该改，最适合冗余。</p>
+<p>实时同步型（需更新）：如商品名称、用户昵称。当用户服务修改昵称时，发送 MQ 事件（如 Kafka&#x2F;RocketMQ），订单服务消费事件并异步更新本地的冗余字段。</p>
+<p>优点：</p>
+<p>查询性能极高，直接单表 SQL 搞定，完美支持分页、排序和过滤。</p>
+<p>消除跨服务网络调用，系统可用性高。</p>
+<p>缺点：</p>
+<p>数据存在最终一致性延迟。</p>
+<p>破坏了一定的数据库范式，写放大（源数据修改需要广播更新多个服务）。</p>
+<p>适用场景： 绝大多数高频列表页查询、只需要冗余少量高频字段（通常是 2~5 个字段）且允许短暂延迟的业务。</p>
+<h4 id="模式三：CQRS模式-命令查询职责分离"><a href="#模式三：CQRS模式-命令查询职责分离" class="headerlink" title="模式三：CQRS模式(命令查询职责分离)"></a>模式三：CQRS模式(命令查询职责分离)</h4><p>当数据需要复杂的跨服务 Join、多维度筛选、聚合统计时，将“写操作”和“读操作”彻底分离。写操作依然打到各个微服务的源数据库，同时通过 CDC（Change Data Capture，如 Debezium + Canal） 或 业务 MQ 将变更数据实时同步到一个专门的读模型库（Read Model）中。</p>
+<p>常见读库选型：</p>
+<p>Elasticsearch：最常见！将订单、用户、商品数据 Join 成大宽表文档写入 ES，轻松应对海量数据的多条件组合查询、全文检索、分页和聚合统计。</p>
+<p>ClickHouse &#x2F; Doris &#x2F; StarRocks：适合 BI 报表、大盘分析、复杂 SQL 关联统计。</p>
+<p>Redis &#x2F; MongoDB：适合固定维度、超高并发的缓存视图读取。</p>
+<p>优点：</p>
+<p>读写彻底解耦，复杂查询不会拖垮核心交易库。</p>
+<p>性能极其强大，能支撑海量数据和任意维度的筛选。</p>
+<p>缺点：</p>
+<p>架构复杂度飙升：需要维护同步链路、数据清洗逻辑、死信队列和数据对账机制。</p>
+<p>最终一致性：源库写入到 ES 可查通常有几百毫秒到几秒的延迟。</p>
+<p>存储成本增加：数据存了两份。</p>
+<p>适用场景： 电商订单中心（支持按商品名、买家名、时间、状态等多维检索）、搜索引擎、数据分析后台。</p>
+<h4 id="模式四：数据联邦与物化视图-现代数据库方案"><a href="#模式四：数据联邦与物化视图-现代数据库方案" class="headerlink" title="模式四：数据联邦与物化视图(现代数据库方案)"></a>模式四：数据联邦与物化视图(现代数据库方案)</h4><p>如果不想自己写大量的 MQ&#x2F;CDC 同步代码，近年来新兴的 OLAP&#x2F;HTAP 数据库和查询引擎提供了更优雅的解法：</p>
+<p>流式物化视图（如 RisingWave, Flink SQL）：直接订阅多个微服务数据库的 Binlog（CDC），用 SQL 定义好 JOIN 逻辑，引擎会持续在流中计算并维护一张实时更新的宽表（物化视图），供业务直接查询。</p>
+<p>联邦查询引擎（如 Trino &#x2F; Presto）：不移动数据，直接用 SQL 跨多个不同的数据库（MySQL、PostgreSQL、MongoDB 等）实时执行 Join。但延迟通常在秒级，仅适合后台分析&#x2F;低频报表，不适合高并发 C 端接口。</p>
+<h4 id="模式五：前端聚合（Client-side-Composition）"><a href="#模式五：前端聚合（Client-side-Composition）" class="headerlink" title="模式五：前端聚合（Client-side Composition）"></a>模式五：前端聚合（Client-side Composition）</h4><p>将聚合逻辑下推到前端（Web &#x2F; App）。页面先渲染主数据（如订单列表），再由前端异步分批调用用户服务、商品服务补充展示信息。</p>
+<p>优点： 后端微服务彻底解耦；首屏主内容渲染快（可配合骨架屏）。</p>
+<p>缺点： 客户端网络开销大（弱网环境下体验差），且容易产生安全和数据裁剪问题。</p>
+<p>适用场景： 信息流页面、非核心区域的异步加载（如“猜你喜欢”、评论区的用户头像和徽章）。</p>
+<h4 id="技术方案对比"><a href="#技术方案对比" class="headerlink" title="技术方案对比"></a>技术方案对比</h4><h3 id="1-3-分布式事务"><a href="#1-3-分布式事务" class="headerlink" title="1.3 分布式事务"></a>1.3 分布式事务</h3><h4 id="微服务时代的事务处理原则"><a href="#微服务时代的事务处理原则" class="headerlink" title="微服务时代的事务处理原则"></a>微服务时代的事务处理原则</h4><ol>
+<li>假定网络或者服务不可靠</li>
+<li>将全局事务建模成一组本地ACID事务</li>
+<li>引入事务补偿机制处理失败场景</li>
+<li>事务始终处在一种明确的状态(不管成功还是失败)</li>
+<li>最终一致</li>
+<li>考虑隔离性</li>
+<li>考虑幂等性</li>
+<li>异步响应式，尽量避免直接同步调用</li>
+</ol>
+<h4 id="Seata"><a href="#Seata" class="headerlink" title="Seata"></a>Seata</h4><p><a target="_blank" rel="noopener" href="https://github.com/seata/seata">Seata Github</a>是阿里巴巴开源分布式事务中间件。</p>
+<p>在Seata中，一个全局分布式事务是由若干个本地分支事务组成的。</p>
+<p><strong>Seata角色</strong></p>
+<ul>
+<li>Transaction Coordinator(TC)：<strong>事务协调器</strong>，维护全局事务的运行状态，驱动全局事务的提交或回滚</li>
+<li>Trasaction Manager(TM)：<strong>事务管理器</strong>，控制全局事务的边界，负责开启一个全局事务，并最终负责发起全局提交或全局回滚</li>
+<li>Resource Manager(RM)：<strong>资源管理器</strong>，控制分支事务，负责分支事务的注册、状态汇报，并驱动分支(本地)事务的提交和回滚</li>
+</ul>
+<p>seata高可用部署例子：<a target="_blank" rel="noopener" href="https://github.com/seata/seata-samples/tree/master/ha">seata ha github</a></p>
+<p><strong>支持框架、数据库和模式</strong></p>
+<ul>
+<li>RPC：Dubbo、Spring Cloud、Motan、SOFA-RPC、自定义RPC框架</li>
+<li>数据库：MySQL、Oracle、PostgreSQL、TiDB和RDS等</li>
+<li>模式：AT(推荐)、TCC、Saga~异步长事务</li>
+</ul>
+<p>参考：<a target="_blank" rel="noopener" href="https://github.com/seata/awesome-seata">Seata PPT文档</a></p>
+<h4 id="Uber-Cadence"><a href="#Uber-Cadence" class="headerlink" title="Uber Cadence"></a>Uber Cadence</h4><p><a target="_blank" rel="noopener" href="https://github.com/uber/cadence">Uber Cadence github</a>是一款开源微服务分布式编排引擎，主要面向异步长事务场景，核心处理引擎是异步的。</p>
+<p><strong>Cadence编程模式</strong></p>
+<ul>
+<li>Activity：活动 or 任务Task or 处理器Handler or 微服务 or Actor or分支事务执行者</li>
+<li>Workflow：工作流 or 编排流程 or 分布式事务流程；长短事务都支持</li>
+<li>Starter(工作流启动&#x2F;触发)：启动&#x2F;发信号&#x2F;查询，同步&#x2F;异步都支持</li>
+</ul>
+<p><strong>Cadence Activity功能</strong></p>
+<ul>
+<li>支持运行任何应用程序代码</li>
+<li>支持是长期运行的任务(heartbeating)</li>
+<li>支持异步执行</li>
+<li>根据设置的重试策略进行自动重试</li>
+<li>支持路由到指定的主机或进程</li>
+<li>通过队列派遣任务执行</li>
+<li>支持对worker进行限流</li>
+<li>支持对queue进行限流</li>
+</ul>
+<p><strong>Cadence Workflows功能</strong></p>
+<ul>
+<li>支持虚拟对象技术(Virtual Objects)</li>
+<li>支持事务</li>
+<li>对活动(Activities)进行编排</li>
+<li>支持接收外部事务并响应</li>
+<li>有状态(包含局部变量和栈)</li>
+<li>支持长期运行</li>
+<li>支持持久化的时钟</li>
+</ul>
+<p><strong>Candence Web UI 工作流查询</strong></p>
+<p><a target="_blank" rel="noopener" href="https://github.com/uber/cadence-web">Web UI</a></p>
+<p><strong>参考</strong></p>
+<ul>
+<li><strong>Cadence: The Only Workflow Platform You’ll Ever Need</strong><ul>
+<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=llmsBGKOuWI&t=606s">https://www.youtube.com/watch?v=llmsBGKOuWI&amp;t=606s</a></li>
+</ul>
+</li>
+<li><strong>Cadence Meetup: Introduction to Cadence</strong><ul>
+<li>长事务案例：Uber EATS（送餐服务）</li>
+<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=-BuIkhc-RM">https://www.youtube.com/watch?v=-BuIkhc-RM</a></li>
+</ul>
+</li>
+<li><strong>Uber Cadence: Fault Tolerant Actor Framework</strong><ul>
+<li>长事务案例：uDebitReward（司机积分服务）</li>
+<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=qce_AqCkFys&t=197s">https://www.youtube.com/watch?v=qce_AqCkFys&amp;t&#x3D;197s</a></li>
+</ul>
+</li>
+<li><strong>更多同步 &#x2F; 异步执行样例</strong><ul>
+<li><a target="_blank" rel="noopener" href="https://github.com/uber/cadence-java-samples">https://github.com/uber/cadence-java-samples</a></li>
+</ul>
+</li>
+</ul>
+<p>进阶学习</p>
+<ul>
+<li><strong>Cadence Meetup: Cadence Architecture</strong><ul>
+<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=5M5eiNBUf4Q">https://www.youtube.com/watch?v=5M5eiNBUf4Q</a></li>
+</ul>
+</li>
+<li><strong>Cadence 源码（可以从早期 release 看起）</strong><ul>
+<li><a target="_blank" rel="noopener" href="https://github.com/uber/cadence">https://github.com/uber/cadence</a></li>
+</ul>
+</li>
+</ul>
+<h3 id="1-4-单体系统解耦拆分"><a href="#1-4-单体系统解耦拆分" class="headerlink" title="1.4 单体系统解耦拆分"></a>1.4 单体系统解耦拆分</h3><h4 id="进行解耦拆分的时机"><a href="#进行解耦拆分的时机" class="headerlink" title="进行解耦拆分的时机"></a>进行解耦拆分的时机</h4><ul>
+<li>研发速度<ul>
+<li>单体耦合系统造成交付效率低下</li>
+<li>团队之间相互依赖，无法独立交付</li>
+<li>新人上手产出很慢</li>
+</ul>
+</li>
+<li>扩展<ul>
+<li>无法再对单体系统进行垂直扩展</li>
+<li>系统的某些部分需要独立扩展能力</li>
+</ul>
+</li>
+<li>部署<ul>
+<li>系统的某些部分需要独立部署能力</li>
+<li>单体发布太慢、太复杂、风险太高</li>
+</ul>
+</li>
+</ul>
+<h4 id="拆分技术1-接口收口"><a href="#拆分技术1-接口收口" class="headerlink" title="拆分技术1 - 接口收口"></a>拆分技术1 - 接口收口</h4><p>不能让应用直接去访问数据库，要通过接口去访问，这一步做到了后面才能将数据库进行拆分。</p>
+<p>应用A-&gt;老DB</p>
+<p>收口后：</p>
+<p>应用A-&gt;服务接口-&gt;老DB</p>
+<h4 id="迁移技术2-数据库迁移"><a href="#迁移技术2-数据库迁移" class="headerlink" title="迁移技术2 - 数据库迁移"></a>迁移技术2 - 数据库迁移</h4><p>在接口收口完成后，应用不再直接访问数据库，而是通过接口去访问，此时可以进行数据库迁移，常用技术是采用服务接口层双写来实现的。</p>
+<p>第一步，对于写入的数据，要同时写入新老DB，对于读操作，只读老DB，同时，由于老DB中有新DB没有的数据，这部分数据需要补偿到新DB中，可以找个时间将老DB中的数据全量导入新DB。<br>第二步，服务层同时读写新老DB，两边都是读写，但是从新DB中读取的数据，只是用于比对，不会发送给调用方，经过一段时间的对比，发现新老数据一致了即可。<br>第三步，服务层读写新DB，老DB只写，经过一段时间证明对新DB的读写没问题了即可。<br>第四步，服务接口只读写新DB，不再读写老DB。</p>
+<h4 id="迁移技术3-数据分发去Join"><a href="#迁移技术3-数据分发去Join" class="headerlink" title="迁移技术3 - 数据分发去Join"></a>迁移技术3 - 数据分发去Join</h4><p>通过数据分发，反正规化的方式去消除Join。如果一个数据依赖于一个待迁移的数据库，那么就分发一份数据给它，此时业务方也要调整一些业务查询的逻辑。</p>
+<h4 id="拆分迁移关键总结"><a href="#拆分迁移关键总结" class="headerlink" title="拆分迁移关键总结"></a>拆分迁移关键总结</h4><ul>
+<li>接口收口</li>
+<li>双写迁移DB<ul>
+<li>增量可回滚</li>
+<li>数据补偿+比对</li>
+</ul>
+</li>
+<li>数据分发去Join</li>
+<li>计划+梳理+沟通+监控</li>
+</ul>
+<h2 id="2-如何解决微服务的数据一致性分发问题"><a href="#2-如何解决微服务的数据一致性分发问题" class="headerlink" title="2.如何解决微服务的数据一致性分发问题"></a>2.如何解决微服务的数据一致性分发问题</h2><h2 id="3-如何解决微服务的数据聚合Join问题"><a href="#3-如何解决微服务的数据聚合Join问题" class="headerlink" title="3.如何解决微服务的数据聚合Join问题"></a>3.如何解决微服务的数据聚合Join问题</h2><h2 id="4-如何解决微服务的分布式事务问题"><a href="#4-如何解决微服务的分布式事务问题" class="headerlink" title="4.如何解决微服务的分布式事务问题"></a>4.如何解决微服务的分布式事务问题</h2><h2 id="5-阿里分布式事务中间件Seata"><a href="#5-阿里分布式事务中间件Seata" class="headerlink" title="5.阿里分布式事务中间件Seata"></a>5.阿里分布式事务中间件Seata</h2><h2 id="6-Uber微服务编排引擎Cadence"><a href="#6-Uber微服务编排引擎Cadence" class="headerlink" title="6.Uber微服务编排引擎Cadence"></a>6.Uber微服务编排引擎Cadence</h2><h2 id="7-如何理解Uber-Cadence的架构设计"><a href="#7-如何理解Uber-Cadence的架构设计" class="headerlink" title="7.如何理解Uber Cadence的架构设计"></a>7.如何理解Uber Cadence的架构设计</h2><h2 id="8-如何实现遗留系统的解耦拆分"><a href="#8-如何实现遗留系统的解耦拆分" class="headerlink" title="8.如何实现遗留系统的解耦拆分"></a>8.如何实现遗留系统的解耦拆分</h2><h2 id="9-拍拍贷系统拆分项目案例"><a href="#9-拍拍贷系统拆分项目案例" class="headerlink" title="9.拍拍贷系统拆分项目案例"></a>9.拍拍贷系统拆分项目案例</h2><h2 id="10-CQRS-CDC技术在线Netflix的实践"><a href="#10-CQRS-CDC技术在线Netflix的实践" class="headerlink" title="10.CQRS&#x2F;CDC技术在线Netflix的实践"></a>10.CQRS&#x2F;CDC技术在线Netflix的实践</h2></article><div class="post-copyright"><div class="copyright-cc-box"><i class="anzhiyufont anzhiyu-icon-copyright"></i></div><div class="post-copyright__author_box"><a class="post-copyright__author_img" href="/" title="头像"><img class="post-copyright__author_img_back" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://bu.dusays.com/2023/04/27/64496e511b09c.jpg" title="头像" alt="头像"><img class="post-copyright__author_img_front" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://bu.dusays.com/2023/04/27/64496e511b09c.jpg" title="头像" alt="头像"></a><div class="post-copyright__author_name">yujianming</div><div class="post-copyright__author_desc">时间线变动记录</div></div><div class="post-copyright__post__info"><a class="post-copyright__original" title="该文章为原创文章，注意版权协议" href="https://hetinto.github.io/2026/12/20/wei-fu-wu-jia-gou/">原创</a><a class="post-copyright-title"><span onclick="rm.copyPageUrl('https://hetinto.github.io/2026/12/20/wei-fu-wu-jia-gou/')">微服务架构</span></a></div><div class="post-tools" id="post-tools"><div class="post-tools-left"><div class="rewardLeftButton"><div class="post-reward" onclick="anzhiyu.addRewardMask()"><div class="reward-button button--animated" title="Support Author"><i class="anzhiyufont anzhiyu-icon-hand-heart-fill"></i>Donate</div><div class="reward-main"><div class="reward-all"><span class="reward-title">Thanks for your support</span><ul class="reward-group"><li class="reward-item"><a href="/images/donate/wechat.jpg" target="_blank"><img class="post-qr-code-img" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/images/donate/wechat.jpg" alt="微信"/></a><div class="post-qr-code-desc">微信</div></li><li class="reward-item"><a href="/images/donate/alipay.jpg" target="_blank"><img class="post-qr-code-img" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/images/donate/alipay.jpg" alt="支付宝"/></a><div class="post-qr-code-desc">支付宝</div></li></ul><a class="reward-main-btn" href="/about/#about-reward" target="_blank"><div class="reward-text">Supporters</div><div class="reward-dec">Your support motivates me to write more 🙏</div></a></div></div></div><div id="quit-box" onclick="anzhiyu.removeRewardMask()" style="display: none"></div></div><div class="shareRight"><div class="share-link mobile"><div class="share-qrcode"><div class="share-button" title="使用手机访问这篇文章"><i class="anzhiyufont anzhiyu-icon-qrcode"></i></div><div class="share-main"><div class="share-main-all"><div id="qrcode" title="https://hetinto.github.io/2026/12/20/wei-fu-wu-jia-gou/"></div><div class="reward-dec">使用手机访问这篇文章</div></div></div></div></div><div class="share-link weibo"><a class="share-button" target="_blank" href="https://service.weibo.com/share/share.php?title=微服务架构&amp;url=https://hetinto.github.io/2026/12/20/wei-fu-wu-jia-gou/&amp;pic=/images/post/1.png" rel="external nofollow noreferrer noopener"><i class="anzhiyufont anzhiyu-icon-weibo"></i></a></div><script>function copyCurrentPageUrl() {
+  var currentPageUrl = window.location.href;
+  var input = document.createElement("input");
+  input.setAttribute("value", currentPageUrl);
+  document.body.appendChild(input);
+  input.select();
+  input.setSelectionRange(0, 99999);
+  document.execCommand("copy");
+  document.body.removeChild(input);
+}</script><div class="share-link copyurl"><div class="share-button" id="post-share-url" title="复制链接" onclick="copyCurrentPageUrl()"><i class="anzhiyufont anzhiyu-icon-link"></i></div></div></div></div></div><div class="post-copyright__notice"><span class="post-copyright-info">All articles in this blog are licensed under <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> unless stating additionally.</span></div></div><div class="post-tools-right"><div class="tag_share"><div class="post-meta__box"><div class="post-meta__box__tag-list"><a class="post-meta__box__tags" href="/tags/%E5%BE%AE%E6%9C%8D%E5%8A%A1/"><span class="tags-punctuation"> <i class="anzhiyufont anzhiyu-icon-tag"></i></span>微服务<span class="tagsPageCount">1</span></a></div></div></div><div class="post_share"><div class="social-share" data-image="https://bu.dusays.com/2023/04/27/64496e511b09c.jpg" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.cbd.int/butterfly-extsrc@1.1.3/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"/><script src="https://cdn.cbd.int/butterfly-extsrc@1.1.3/sharejs/dist/js/social-share.min.js" defer="defer"></script></div></div><nav class="pagination-post" id="pagination"><div class="prev-post pull-left"><a href="/2024/06/06/attribute-aligned-segv/"><img class="prev-cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post"><div class="pagination-info"><div class="label">Previous Post</div><div class="prev_info">__attribute__((aligned())) SEGV</div></div></a></div><div class="next-post pull-right"><a href="/2026/12/20/fen-bu-shi-jia-gou/"><img class="next-cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/images/post/1.png" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post"><div class="pagination-info"><div class="label">Next Post</div><div class="next_info">分布式架构</div></div></a></div></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="card-content"><div class="author-info-avatar"><img class="avatar-img" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://bu.dusays.com/2023/04/27/64496e511b09c.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info__description"></div></div></div><div class="card-widget anzhiyu-right-widget" id="card-wechat" onclick="null"><div id="flip-wrapper"><div id="flip-content"><div class="face" style="background: url(https://bu.dusays.com/2023/01/13/63c02edf44033.png) center center / 100% no-repeat"></div><div class="back face" style="background: url(https://bu.dusays.com/2023/05/13/645fa415e8694.png) center center / 100% no-repeat"></div></div></div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-bars"></i><span>Catalog</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#1-%E5%BE%AE%E6%9C%8D%E5%8A%A1%E7%9A%84%E5%9B%9B%E5%A4%A7%E6%8A%80%E6%9C%AF%E9%9A%BE%E9%A2%98"><span class="toc-number">1.</span> <span class="toc-text">1.微服务的四大技术难题</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-1-%E6%95%B0%E6%8D%AE%E4%B8%80%E8%87%B4%E6%80%A7%E5%88%86%E5%8F%91"><span class="toc-number">1.1.</span> <span class="toc-text">1.1 数据一致性分发</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%A8%A1%E5%BC%8F%E4%B8%80%EF%BC%9A%E4%BA%8B%E5%8A%A1%E6%80%A7%E5%8F%91%E4%BB%B6%E7%AE%B1-Transactional-Outbox"><span class="toc-number">1.1.1.</span> <span class="toc-text">模式一：事务性发件箱(Transactional Outbox)</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%A8%A1%E5%BC%8F%E4%BA%8C%EF%BC%9A%E5%8F%98%E6%9B%B4%E6%95%B0%E6%8D%AE%E6%8D%95%E8%8E%B7-Change-Data-Capture-CDC"><span class="toc-number">1.1.2.</span> <span class="toc-text">模式二：变更数据捕获(Change Data Capture, CDC)</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-2-%E6%95%B0%E6%8D%AE%E8%81%9A%E5%90%88Join"><span class="toc-number">1.2.</span> <span class="toc-text">1.2 数据聚合Join</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%A8%A1%E5%BC%8F%E4%B8%80%EF%BC%9AAPI%E7%BB%84%E5%90%88%E6%A8%A1%E5%BC%8F-API-Composition-%E5%86%85%E5%AD%98Join"><span class="toc-number">1.2.1.</span> <span class="toc-text">模式一：API组合模式(API Composition&#x2F;内存Join)</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%A8%A1%E5%BC%8F%E4%BA%8C%EF%BC%9A%E6%95%B0%E6%8D%AE%E5%86%97%E4%BD%99-%E5%AE%BD%E8%A1%A8-%E5%AD%97%E6%AE%B5%E5%BF%AB%E7%85%A7"><span class="toc-number">1.2.2.</span> <span class="toc-text">模式二：数据冗余(宽表&#x2F;字段快照)</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%A8%A1%E5%BC%8F%E4%B8%89%EF%BC%9ACQRS%E6%A8%A1%E5%BC%8F-%E5%91%BD%E4%BB%A4%E6%9F%A5%E8%AF%A2%E8%81%8C%E8%B4%A3%E5%88%86%E7%A6%BB"><span class="toc-number">1.2.3.</span> <span class="toc-text">模式三：CQRS模式(命令查询职责分离)</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%A8%A1%E5%BC%8F%E5%9B%9B%EF%BC%9A%E6%95%B0%E6%8D%AE%E8%81%94%E9%82%A6%E4%B8%8E%E7%89%A9%E5%8C%96%E8%A7%86%E5%9B%BE-%E7%8E%B0%E4%BB%A3%E6%95%B0%E6%8D%AE%E5%BA%93%E6%96%B9%E6%A1%88"><span class="toc-number">1.2.4.</span> <span class="toc-text">模式四：数据联邦与物化视图(现代数据库方案)</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%A8%A1%E5%BC%8F%E4%BA%94%EF%BC%9A%E5%89%8D%E7%AB%AF%E8%81%9A%E5%90%88%EF%BC%88Client-side-Composition%EF%BC%89"><span class="toc-number">1.2.5.</span> <span class="toc-text">模式五：前端聚合（Client-side Composition）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88%E5%AF%B9%E6%AF%94"><span class="toc-number">1.2.6.</span> <span class="toc-text">技术方案对比</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-3-%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1"><span class="toc-number">1.3.</span> <span class="toc-text">1.3 分布式事务</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%BE%AE%E6%9C%8D%E5%8A%A1%E6%97%B6%E4%BB%A3%E7%9A%84%E4%BA%8B%E5%8A%A1%E5%A4%84%E7%90%86%E5%8E%9F%E5%88%99"><span class="toc-number">1.3.1.</span> <span class="toc-text">微服务时代的事务处理原则</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#Seata"><span class="toc-number">1.3.2.</span> <span class="toc-text">Seata</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#Uber-Cadence"><span class="toc-number">1.3.3.</span> <span class="toc-text">Uber Cadence</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-4-%E5%8D%95%E4%BD%93%E7%B3%BB%E7%BB%9F%E8%A7%A3%E8%80%A6%E6%8B%86%E5%88%86"><span class="toc-number">1.4.</span> <span class="toc-text">1.4 单体系统解耦拆分</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%BF%9B%E8%A1%8C%E8%A7%A3%E8%80%A6%E6%8B%86%E5%88%86%E7%9A%84%E6%97%B6%E6%9C%BA"><span class="toc-number">1.4.1.</span> <span class="toc-text">进行解耦拆分的时机</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%8B%86%E5%88%86%E6%8A%80%E6%9C%AF1-%E6%8E%A5%E5%8F%A3%E6%94%B6%E5%8F%A3"><span class="toc-number">1.4.2.</span> <span class="toc-text">拆分技术1 - 接口收口</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%BF%81%E7%A7%BB%E6%8A%80%E6%9C%AF2-%E6%95%B0%E6%8D%AE%E5%BA%93%E8%BF%81%E7%A7%BB"><span class="toc-number">1.4.3.</span> <span class="toc-text">迁移技术2 - 数据库迁移</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%BF%81%E7%A7%BB%E6%8A%80%E6%9C%AF3-%E6%95%B0%E6%8D%AE%E5%88%86%E5%8F%91%E5%8E%BBJoin"><span class="toc-number">1.4.4.</span> <span class="toc-text">迁移技术3 - 数据分发去Join</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%8B%86%E5%88%86%E8%BF%81%E7%A7%BB%E5%85%B3%E9%94%AE%E6%80%BB%E7%BB%93"><span class="toc-number">1.4.5.</span> <span class="toc-text">拆分迁移关键总结</span></a></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2-%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3%E5%BE%AE%E6%9C%8D%E5%8A%A1%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%80%E8%87%B4%E6%80%A7%E5%88%86%E5%8F%91%E9%97%AE%E9%A2%98"><span class="toc-number">2.</span> <span class="toc-text">2.如何解决微服务的数据一致性分发问题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#3-%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3%E5%BE%AE%E6%9C%8D%E5%8A%A1%E7%9A%84%E6%95%B0%E6%8D%AE%E8%81%9A%E5%90%88Join%E9%97%AE%E9%A2%98"><span class="toc-number">3.</span> <span class="toc-text">3.如何解决微服务的数据聚合Join问题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#4-%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3%E5%BE%AE%E6%9C%8D%E5%8A%A1%E7%9A%84%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1%E9%97%AE%E9%A2%98"><span class="toc-number">4.</span> <span class="toc-text">4.如何解决微服务的分布式事务问题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#5-%E9%98%BF%E9%87%8C%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1%E4%B8%AD%E9%97%B4%E4%BB%B6Seata"><span class="toc-number">5.</span> <span class="toc-text">5.阿里分布式事务中间件Seata</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#6-Uber%E5%BE%AE%E6%9C%8D%E5%8A%A1%E7%BC%96%E6%8E%92%E5%BC%95%E6%93%8ECadence"><span class="toc-number">6.</span> <span class="toc-text">6.Uber微服务编排引擎Cadence</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#7-%E5%A6%82%E4%BD%95%E7%90%86%E8%A7%A3Uber-Cadence%E7%9A%84%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1"><span class="toc-number">7.</span> <span class="toc-text">7.如何理解Uber Cadence的架构设计</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#8-%E5%A6%82%E4%BD%95%E5%AE%9E%E7%8E%B0%E9%81%97%E7%95%99%E7%B3%BB%E7%BB%9F%E7%9A%84%E8%A7%A3%E8%80%A6%E6%8B%86%E5%88%86"><span class="toc-number">8.</span> <span class="toc-text">8.如何实现遗留系统的解耦拆分</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#9-%E6%8B%8D%E6%8B%8D%E8%B4%B7%E7%B3%BB%E7%BB%9F%E6%8B%86%E5%88%86%E9%A1%B9%E7%9B%AE%E6%A1%88%E4%BE%8B"><span class="toc-number">9.</span> <span class="toc-text">9.拍拍贷系统拆分项目案例</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#10-CQRS-CDC%E6%8A%80%E6%9C%AF%E5%9C%A8%E7%BA%BFNetflix%E7%9A%84%E5%AE%9E%E8%B7%B5"><span class="toc-number">10.</span> <span class="toc-text">10.CQRS&#x2F;CDC技术在线Netflix的实践</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="anzhiyufont anzhiyu-icon-history"></i><span>Recent Post</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/20/fu-wu-qi-de-chu-shi-hua/" title="linux系统初始设置">linux系统初始设置</a><time datetime="2026-12-20T01:13:09.000Z" title="Created 2026-12-20 09:13:09">2026-12-20</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/20/fen-bu-shi-jia-gou/" title="分布式架构"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/images/post/1.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="分布式架构"/></a><div class="content"><a class="title" href="/2026/12/20/fen-bu-shi-jia-gou/" title="分布式架构">分布式架构</a><time datetime="2026-12-19T16:00:00.000Z" title="Created 2026-12-20 00:00:00">2026-12-20</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/20/wei-fu-wu-jia-gou/" title="微服务架构"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/images/post/1.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="微服务架构"/></a><div class="content"><a class="title" href="/2026/12/20/wei-fu-wu-jia-gou/" title="微服务架构">微服务架构</a><time datetime="2026-12-19T16:00:00.000Z" title="Created 2026-12-20 00:00:00">2026-12-20</time></div></div><div class="aside-list-item"><div class="content"><a class="title" href="/2024/06/06/attribute-aligned-segv/" title="__attribute__((aligned())) SEGV">__attribute__((aligned())) SEGV</a><time datetime="2024-06-06T02:43:26.000Z" title="Created 2024-06-06 10:43:26">2024-06-06</time></div></div><div class="aside-list-item"><div class="content"><a class="title" href="/2024/05/29/vscode-pei-zhi-c-c-huan-jing/" title="VSCode配置C/C++环境">VSCode配置C/C++环境</a><time datetime="2024-05-29T06:07:40.000Z" title="Created 2024-05-29 14:07:40">2024-05-29</time></div></div></div></div></div></div></div></main><footer id="footer"><div id="footer-wrap"></div><div id="footer-bar"><div class="footer-bar-links"><div class="footer-bar-left"><div id="footer-bar-tips"><div class="copyright">&copy;2020 - 2026 By <a class="footer-bar-link" href="/" title="yujianming" target="_blank">yujianming</a></div></div><div id="footer-type-tips"></div></div><div class="footer-bar-right"><a class="footer-bar-link" target="_blank" rel="noopener" href="https://github.com/anzhiyu-c/hexo-theme-anzhiyu" title="主题">主题</a></div></div></div></footer></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="sidebar-site-data site-data is-center"><a href="/archives/" title="archive"><div class="headline">Articles</div><div class="length-num">13</div></a><a href="/tags/" title="tag"><div class="headline">Tags</div><div class="length-num">7</div></a><a href="/categories/" title="category"><div class="headline">Categories</div><div class="length-num">0</div></a></div><span class="sidebar-menu-item-title">Function</span><div class="sidebar-menu-item"><a class="darkmode_switchbutton menu-child" href="javascript:void(0);" title="Display Mode"><i class="anzhiyufont anzhiyu-icon-circle-half-stroke"></i><span>Display Mode</span></a></div><div class="back-menu-list-groups"><div class="back-menu-list-group"><div class="back-menu-list-title">网页</div><div class="back-menu-list"><a class="back-menu-item" target="_blank" rel="noopener" href="https://hexo.anheyu.com/" title="博客"><img class="back-menu-item-icon" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="/img/favicon.ico" alt="博客"/><span class="back-menu-item-text">博客</span></a></div></div><div class="back-menu-list-group"><div class="back-menu-list-title">项目</div><div class="back-menu-list"><a class="back-menu-item" target="_blank" rel="noopener" href="https://image.anheyu.com/" title="安知鱼图床"><img class="back-menu-item-icon" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onerror="this.onerror=null,this.src=&quot;/img/404.jpg&quot;" data-lazy-src="https://image.anheyu.com/favicon.ico" alt="安知鱼图床"/><span class="back-menu-item-text">安知鱼图床</span></a></div></div></div><span class="sidebar-menu-item-title">标签</span><div class="card-tags"><div class="item-headline"></div><div class="card-tag-cloud"><a href="/tags/Debug/" style="font-size: 0.88rem;">Debug<sup>1</sup></a><a href="/tags/Git/" style="font-size: 0.88rem;">Git<sup>1</sup></a><a href="/tags/Linux-Software/" style="font-size: 0.88rem;">Linux Software<sup>1</sup></a><a href="/tags/Performance/" style="font-size: 0.88rem;">Performance<sup>1</sup></a><a href="/tags/Python/" style="font-size: 0.88rem;">Python<sup>1</sup></a><a href="/tags/%E5%88%86%E5%B8%83%E5%BC%8F/" style="font-size: 0.88rem;">分布式<sup>1</sup></a><a href="/tags/%E5%BE%AE%E6%9C%8D%E5%8A%A1/" style="font-size: 0.88rem;">微服务<sup>1</sup></a></div></div><hr/></div></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="Read Mode"><i class="anzhiyufont anzhiyu-icon-book-open"></i></button><button id="translateLink" type="button" title="Switch Between Traditional Chinese And Simplified Chinese">繁</button><button id="darkmode" type="button" title="Switch Between Light And Dark Mode"><i class="anzhiyufont anzhiyu-icon-circle-half-stroke"></i></button><button id="hide-aside-btn" type="button" title="Toggle between single-column and double-column"><i class="anzhiyufont anzhiyu-icon-arrows-left-right"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="Setting"><i class="anzhiyufont anzhiyu-icon-gear"></i></button><button class="close" id="mobile-toc-button" type="button" title="Table Of Contents"><i class="anzhiyufont anzhiyu-icon-list-ul"></i></button><button id="go-up" type="button" title="Back To Top"><i class="anzhiyufont anzhiyu-icon-arrow-up"></i></button></div></div><div id="nav-music"><a id="nav-music-hoverTips" onclick="anzhiyu.musicToggle()" accesskey="m">播放音乐</a><div id="console-music-bg"></div><meting-js id="8152976493" server="netease" type="playlist" mutex="true" preload="none" theme="var(--anzhiyu-main)" data-lrctype="0" order="random" volume="0.7"></meting-js></div><div id="rightMenu"><div class="rightMenu-group rightMenu-small"><div class="rightMenu-item" id="menu-backward"><i class="anzhiyufont anzhiyu-icon-arrow-left"></i></div><div class="rightMenu-item" id="menu-forward"><i class="anzhiyufont anzhiyu-icon-arrow-right"></i></div><div class="rightMenu-item" id="menu-refresh"><i class="anzhiyufont anzhiyu-icon-arrow-rotate-right" style="font-size: 1rem;"></i></div><div class="rightMenu-item" id="menu-top"><i class="anzhiyufont anzhiyu-icon-arrow-up"></i></div></div><div class="rightMenu-group rightMenu-line rightMenuPlugin"><div class="rightMenu-item" id="menu-copytext"><i class="anzhiyufont anzhiyu-icon-copy"></i><span>复制选中文本</span></div><div class="rightMenu-item" id="menu-pastetext"><i class="anzhiyufont anzhiyu-icon-paste"></i><span>粘贴文本</span></div><a class="rightMenu-item" id="menu-commenttext"><i class="anzhiyufont anzhiyu-icon-comment-medical"></i><span>引用到评论</span></a><div class="rightMenu-item" id="menu-newwindow"><i class="anzhiyufont anzhiyu-icon-window-restore"></i><span>新窗口打开</span></div><div class="rightMenu-item" id="menu-copylink"><i class="anzhiyufont anzhiyu-icon-link"></i><span>复制链接地址</span></div><div class="rightMenu-item" id="menu-copyimg"><i class="anzhiyufont anzhiyu-icon-images"></i><span>复制此图片</span></div><div class="rightMenu-item" id="menu-downloadimg"><i class="anzhiyufont anzhiyu-icon-download"></i><span>下载此图片</span></div><div class="rightMenu-item" id="menu-newwindowimg"><i class="anzhiyufont anzhiyu-icon-window-restore"></i><span>新窗口打开图片</span></div><div class="rightMenu-item" id="menu-search"><i class="anzhiyufont anzhiyu-icon-magnifying-glass"></i><span>站内搜索</span></div><div class="rightMenu-item" id="menu-searchBaidu"><i class="anzhiyufont anzhiyu-icon-magnifying-glass"></i><span>百度搜索</span></div><div class="rightMenu-item" id="menu-music-toggle"><i class="anzhiyufont anzhiyu-icon-play"></i><span>播放音乐</span></div><div class="rightMenu-item" id="menu-music-back"><i class="anzhiyufont anzhiyu-icon-backward"></i><span>切换到上一首</span></div><div class="rightMenu-item" id="menu-music-forward"><i class="anzhiyufont anzhiyu-icon-forward"></i><span>切换到下一首</span></div><div class="rightMenu-item" id="menu-music-playlist" onclick="window.open(&quot;https://y.qq.com/n/ryqq/playlist/8802438608&quot;, &quot;_blank&quot;);" style="display: none;"><i class="anzhiyufont anzhiyu-icon-radio"></i><span>查看所有歌曲</span></div><div class="rightMenu-item" id="menu-music-copyMusicName"><i class="anzhiyufont anzhiyu-icon-copy"></i><span>复制歌名</span></div></div><div class="rightMenu-group rightMenu-line rightMenuOther"><a class="rightMenu-item menu-link" id="menu-randomPost"><i class="anzhiyufont anzhiyu-icon-shuffle"></i><span>随便逛逛</span></a><a class="rightMenu-item menu-link" href="/categories/"><i class="anzhiyufont anzhiyu-icon-cube"></i><span>博客分类</span></a><a class="rightMenu-item menu-link" href="/tags/"><i class="anzhiyufont anzhiyu-icon-tags"></i><span>文章标签</span></a></div><div class="rightMenu-group rightMenu-line rightMenuOther"><a class="rightMenu-item" id="menu-copy" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-copy"></i><span>复制地址</span></a><a class="rightMenu-item" id="menu-commentBarrage" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-message"></i><span class="menu-commentBarrage-text">关闭热评</span></a><a class="rightMenu-item" id="menu-darkmode" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-circle-half-stroke"></i><span class="menu-darkmode-text">深色模式</span></a><a class="rightMenu-item" id="menu-translate" href="javascript:void(0);"><i class="anzhiyufont anzhiyu-icon-language"></i><span>轉為繁體</span></a></div></div><div id="rightmenu-mask"></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.cbd.int/@fancyapps/ui@6.1.6/dist/fancybox/fancybox.umd.js"></script><script src="https://cdn.cbd.int/instant.page@5.2.0/instantpage.js" type="module"></script><script src="https://cdn.cbd.int/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js"></script><script src="https://cdn.cbd.int/node-snackbar@0.1.16/dist/snackbar.min.js"></script><canvas id="universe"></canvas><script async src="https://npm.elemecdn.com/anzhiyu-theme-static@1.0.0/dark/dark.js"></script><script>// 消除控制台打印
+var HoldLog = console.log;
+console.log = function () {};
+let now1 = new Date();
+queueMicrotask(() => {
+  const Log = function () {
+    HoldLog.apply(console, arguments);
+  }; //在恢复前输出日志
+  const grt = new Date("04/01/2021 00:00:00"); //此处修改你的建站时间或者网站上线时间
+  now1.setTime(now1.getTime() + 250);
+  const days = (now1 - grt) / 1000 / 60 / 60 / 24;
+  const dnum = Math.floor(days);
+  const ascll = [
+    `欢迎使用安知鱼!`,
+    `生活明朗, 万物可爱`,
+    `
+        
+       █████╗ ███╗   ██╗███████╗██╗  ██╗██╗██╗   ██╗██╗   ██╗
+      ██╔══██╗████╗  ██║╚══███╔╝██║  ██║██║╚██╗ ██╔╝██║   ██║
+      ███████║██╔██╗ ██║  ███╔╝ ███████║██║ ╚████╔╝ ██║   ██║
+      ██╔══██║██║╚██╗██║ ███╔╝  ██╔══██║██║  ╚██╔╝  ██║   ██║
+      ██║  ██║██║ ╚████║███████╗██║  ██║██║   ██║   ╚██████╔╝
+      ╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═╝╚═╝   ╚═╝    ╚═════╝
+        
+        `,
+    "已上线",
+    dnum,
+    "天",
+    "©2020 By 安知鱼 V1.7.1",
+  ];
+  const ascll2 = [`NCC2-036`, `调用前置摄像头拍照成功，识别为【小笨蛋】.`, `Photo captured: `, `🤪`];
+
+  setTimeout(
+    Log.bind(
+      console,
+      `\n%c${ascll[0]} %c ${ascll[1]} %c ${ascll[2]} %c${ascll[3]}%c ${ascll[4]}%c ${ascll[5]}\n\n%c ${ascll[6]}\n`,
+      "color:#425AEF",
+      "",
+      "color:#425AEF",
+      "color:#425AEF",
+      "",
+      "color:#425AEF",
+      ""
+    )
+  );
+  setTimeout(
+    Log.bind(
+      console,
+      `%c ${ascll2[0]} %c ${ascll2[1]} %c \n${ascll2[2]} %c\n${ascll2[3]}\n`,
+      "color:white; background-color:#4fd953",
+      "",
+      "",
+      'background:url("https://npm.elemecdn.com/anzhiyu-blog@1.1.6/img/post/common/tinggge.gif") no-repeat;font-size:450%'
+    )
+  );
+
+  setTimeout(Log.bind(console, "%c WELCOME %c 你好，小笨蛋.", "color:white; background-color:#4f90d9", ""));
+
+  setTimeout(
+    console.warn.bind(
+      console,
+      "%c ⚡ Powered by 安知鱼 %c 你正在访问 yujianming 的博客.",
+      "color:white; background-color:#f0ad4e",
+      ""
+    )
+  );
+
+  setTimeout(Log.bind(console, "%c W23-12 %c 你已打开控制台.", "color:white; background-color:#4f90d9", ""));
+
+  setTimeout(
+    console.warn.bind(console, "%c S013-782 %c 你现在正处于监控中.", "color:white; background-color:#d9534f", "")
+  );
+});</script><script async src="/anzhiyu/random.js"></script><div class="js-pjax"><input type="hidden" name="page-type" id="page-type" value="post"></div><script>var visitorMail = "";
+</script><script async data-pjax src="https://cdn.cbd.int/anzhiyu-theme-static@1.0.0/waterfall/waterfall.js"></script><script src="https://cdn.cbd.int/qrcodejs@1.0.0/qrcode.min.js"></script><link rel="stylesheet" href="https://cdn.cbd.int/anzhiyu-theme-static@1.1.9/icon/ali_iconfont_css.css"><link rel="stylesheet" href="https://cdn.cbd.int/anzhiyu-theme-static@1.0.0/aplayer/APlayer.min.css" media="print" onload="this.media='all'"><script src="https://cdn.cbd.int/anzhiyu-blog-static@1.0.1/js/APlayer.min.js"></script><script src="https://cdn.cbd.int/hexo-anzhiyu-music@1.0.1/assets/js/Meting2.min.js"></script><script src="https://cdn.cbd.int/pjax@0.2.8/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+  // removeEventListener scroll 
+  anzhiyu.removeGlobalFnEvent('pjax')
+  anzhiyu.removeGlobalFnEvent('themeChange')
+
+  document.getElementById('rightside').classList.remove('rightside-show')
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', e => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script charset="UTF-8" src="https://cdn.cbd.int/anzhiyu-theme-static@1.1.5/accesskey/accesskey.js"></script></div><div id="popup-window"><div class="popup-window-title">通知</div><div class="popup-window-divider"></div><div class="popup-window-content"><div class="popup-tip">你好呀</div><div class="popup-link"><i class="anzhiyufont anzhiyu-icon-arrow-circle-right"></i></div></div></div></body></html>
