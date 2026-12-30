@@ -53,6 +53,18 @@
     <author>
       <name>yujianming</name>
     </author>
+    <category term="音乐" scheme="https://hetinto.github.io/tags/%E9%9F%B3%E4%B9%90/"/>
+    <id>https://hetinto.github.io/2026/12/20/tta-ge-shi-yin-pin-ge-shi-zhuan-flac/</id>
+    <link href="https://hetinto.github.io/2026/12/20/tta-ge-shi-yin-pin-ge-shi-zhuan-flac/"/>
+    <published>2026-12-19T16:00:00.000Z</published>
+    <summary>音频处理技术</summary>
+    <title>tta格式音频格式转flac</title>
+    <updated>2026-12-30T15:10:11.837Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>yujianming</name>
+    </author>
     <id>https://hetinto.github.io/2024/06/06/attribute-aligned-segv/</id>
     <link href="https://hetinto.github.io/2024/06/06/attribute-aligned-segv/"/>
     <published>2024-06-06T02:43:26.000Z</published>

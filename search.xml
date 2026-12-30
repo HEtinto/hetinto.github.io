@@ -55,6 +55,25 @@
     
     
     <entry>
+      <title>tta格式音频格式转flac</title>
+      <link href="/2026/12/20/tta-ge-shi-yin-pin-ge-shi-zhuan-flac/"/>
+      <url>/2026/12/20/tta-ge-shi-yin-pin-ge-shi-zhuan-flac/</url>
+      
+        <content type="html"><![CDATA[<h2 id="处理过程记录"><a href="#处理过程记录" class="headerlink" title="处理过程记录"></a>处理过程记录</h2><h3 id="1-使用ffmpeg命令将tta格式音频转换为flac"><a href="#1-使用ffmpeg命令将tta格式音频转换为flac" class="headerlink" title="1.使用ffmpeg命令将tta格式音频转换为flac"></a>1.使用ffmpeg命令将tta格式音频转换为flac</h3><figure class="highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">ffmpeg -i &quot;input.tta&quot; -c:a flac &quot;output.flac&quot;</span><br></pre></td></tr></table></figure><h3 id="2-使用cue分轨文件进行分轨"><a href="#2-使用cue分轨文件进行分轨" class="headerlink" title="2.使用cue分轨文件进行分轨"></a>2.使用cue分轨文件进行分轨</h3><p>使用软件<a href="https://www.medieval.it/apps/native/windows/cue-splitter">Medieval CUE Splitter</a>软件打开flac格式音频所在目录的<code>.cue</code>分轨信息文件，出现分轨信息后，点击<code>split!</code>选择输出目录进行分轨。</p><h3 id="3-注意"><a href="#3-注意" class="headerlink" title="3.注意"></a>3.注意</h3><p>注意处理顺序，顺序错误可能导致音频标题、歌手等信息丢失。</p>]]></content>
+      
+      
+      
+        <tags>
+            
+            <tag> 音乐 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>__attribute__((aligned())) SEGV</title>
       <link href="/2024/06/06/attribute-aligned-segv/"/>
       <url>/2024/06/06/attribute-aligned-segv/</url>
